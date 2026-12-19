@@ -186,7 +186,6 @@ export default function App() {
       <Backdrop />
       <aside className={`side ${sideOpen ? 'open' : ''}`}>
         <div className="brand"><span>{APP_NAME}</span><small>by Misbah</small></div>
-        <p className="tagline">What IR and politics journals are publishing now</p>
         <nav className="tabs" aria-label="Sections">
           <button aria-current={tab === 'research' ? 'page' : undefined} onClick={() => { set({ tab: 'research' }); setSideOpen(false); }}><Icon d="M4 5.5C6 4.5 8 4.5 10 6c2-1.5 4-1.5 6-.5V15c-2-1-4-1-6 .5-2-1.5-4-1.5-6-.5V5.5ZM10 6v9.5" />Journal research</button>
           <button aria-current={tab === 'news' ? 'page' : undefined} onClick={() => { set({ tab: 'news' }); setSideOpen(false); }}><Icon d="M4 4h10v12H5a1 1 0 0 1-1-1V4Zm10 3h2v8a1 1 0 0 1-1 1h-1M7 7h4M7 10h4M7 13h2" />World news</button>
@@ -238,6 +237,7 @@ export default function App() {
 
       <main className="main">
         <header className="top">
+          <div className="brand mbrand"><span>{APP_NAME}</span><small>by Misbah</small></div>
           <button className="icon menu" aria-label="Filters" onClick={() => setSideOpen(o => !o)}><Icon d="M3.5 6h13M3.5 10h13M3.5 14h13" /></button>
           <form className="search" onSubmit={e => { e.preventDefault(); setQuery(filter.trim()); setFilter(''); }}>
             <Icon d="M8.5 3.5a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm3.6 8.6 4.4 4.4" />
@@ -274,6 +274,14 @@ export default function App() {
         </section>
       </main>
 
+      {sideOpen && <div className="scrim sheet-scrim" onClick={() => setSideOpen(false)} />}
+      <nav className="bottombar" aria-label="App">
+        <button aria-current={tab === 'research' && !sideOpen ? 'page' : undefined} onClick={() => { set({ tab: 'research' }); setSideOpen(false); window.scrollTo({ top: 0, behavior: 'smooth' }); }}><Icon d="M4 5.5C6 4.5 8 4.5 10 6c2-1.5 4-1.5 6-.5V15c-2-1-4-1-6 .5-2-1.5-4-1.5-6-.5V5.5ZM10 6v9.5" /><span>Research</span></button>
+        <button aria-current={tab === 'news' && !sideOpen ? 'page' : undefined} onClick={() => { set({ tab: 'news' }); setSideOpen(false); window.scrollTo({ top: 0, behavior: 'smooth' }); }}><Icon d="M4 4h10v12H5a1 1 0 0 1-1-1V4Zm10 3h2v8a1 1 0 0 1-1 1h-1M7 7h4M7 10h4M7 13h2" /><span>News</span></button>
+        <button aria-current={sideOpen ? 'page' : undefined} onClick={() => setSideOpen(o => !o)}><Icon d="M3.5 6h13M6 10h8M8.5 14h3" /><span>Filters{topics.size ? ` · ${topics.size}` : ''}</span></button>
+        <button onClick={() => { setSideOpen(false); setLibOpen(true); }}><Icon d="M6 3.5h8v13l-4-3-4 3v-13Z" /><span>Library{library.items.length ? ` · ${library.items.length}` : ''}</span></button>
+      </nav>
+
       {savePop && <SavePop pop={savePop} library={library} onClose={() => setSavePop(null)} onSave={f => { saveTo(savePop.it, f); setSavePop(null); }} onNewFolder={addFolder} />}
       {libOpen && <Library library={library} setLibrary={setLibrary} onClose={() => setLibOpen(false)} onCopy={copy} flash={flash} />}
       {toast && <div className="toast" role="status">{toast}</div>}
@@ -283,13 +291,13 @@ export default function App() {
 
 function Paper({ p, i, saved, onSave, onUnsave, onCite, onTopic, activeTopics }) {
   const [open, setOpen] = useState(false);
-  const long = p.abstract && p.abstract.length > 300;
+  const long = p.abstract && p.abstract.length > 240;
   return (
     <article className="card" style={{ '--d': `${Math.min(i, 12) * 30}ms` }}>
       <div className="meta head"><span className="j">{p.journal}</span>{p.q && <span className={`q ${p.q}`}>{p.q}</span>}<span>{fmtDate(p.date)}</span></div>
       <a className="t" href={p.url} target="_blank" rel="noopener noreferrer">{p.title}</a>
       {p.authors?.length > 0 && <div className="meta">{authorsShort(p.authors)}</div>}
-      {p.abstract && <p className="abs">{open || !long ? p.abstract : p.abstract.slice(0, 300) + '…'}{long && <button className="link" onClick={() => setOpen(o => !o)}>{open ? ' Show less' : ' Read abstract'}</button>}</p>}
+      {p.abstract ? <p className="abs">{open || !long ? p.abstract : p.abstract.slice(0, 240).replace(/\s+\S*$/, '') + '…'}{long && <button className="link" onClick={() => setOpen(o => !o)}>{open ? ' Show less' : ' Read abstract'}</button>}</p> : <p className="abs none">The journal has not shared an abstract yet. Open the article to read it.</p>}
       {p.topics.length > 0 && <div className="tags">{p.topics.slice(0, 4).map(t => <button key={t} aria-pressed={activeTopics.has(t)} onClick={() => onTopic(t)}>{topicIndex.get(t)?.label}</button>)}</div>}
       <div className="acts">
         <a className="btn" href={p.url} target="_blank" rel="noopener noreferrer">Open article</a>
@@ -309,7 +317,7 @@ function Story({ n, i, saved, onSave, onUnsave }) {
       {img && <img className="thumb" src={img} alt="" loading="lazy" referrerPolicy="no-referrer" onError={() => setImg('')} />}
       <div className="meta head"><span className="j">{n.source}</span><span>{timeAgo(n.published)}</span></div>
       <a className="t" href={n.url} target="_blank" rel="noopener noreferrer">{n.title}</a>
-      {n.snippet && <p className="abs">{n.snippet.slice(0, 260)}</p>}
+      {n.snippet && <p className="abs">{n.snippet.length > 200 ? n.snippet.slice(0, 200).replace(/\s+\S*$/, '') + '…' : n.snippet}</p>}
       <div className="acts">
         <a className="btn" href={n.url} target="_blank" rel="noopener noreferrer">Read story</a>
         {saved ? <button className="btn on" onClick={onUnsave}>Saved ✓</button> : <button className="btn" onClick={onSave}>Save</button>}
