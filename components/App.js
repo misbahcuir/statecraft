@@ -9,7 +9,7 @@ const RANGES = [[1, 'Today'], [3, 'Last 3 days'], [7, 'Last week'], [30, 'Last m
 const NEWS_RANGES = [[1, 'Today'], [3, 'Last 3 days'], [7, 'Last week'], [30, 'Last month']];
 const QUARTILES = ['Q1', 'Q2', 'Q3', 'Q4'];
 const LIB_KEY = 'statecraft-library-v1';
-const UI_KEY = 'statecraft-ui-v3';
+const UI_KEY = 'statecraft-ui-v4';
 const ALL_Q = ['Q1', 'Q2', 'Q3', 'Q4'];
 const Brand = ({ className = '' }) => <div className={`brand ${className}`} aria-label="the statecraft"><span className="word"><u>the</u>state<b>craft</b><i>.</i></span></div>;
 
@@ -55,7 +55,7 @@ function useStored(key, initial) {
 }
 
 export default function App() {
-  const [ui, setUi, uiReady] = useStored(UI_KEY, { tab: 'research', days: 7, newsDays: 7, quartiles: ALL_Q, sort: 'newest' });
+  const [ui, setUi, uiReady] = useStored(UI_KEY, { tab: 'research', days: 7, newsDays: 1, quartiles: ALL_Q, sort: 'newest' });
   const [library, setLibrary] = useStored(LIB_KEY, { folders: [], items: [] });
   const tab = ui.tab;
   const set = patch => setUi(u => ({ ...u, ...patch }));
