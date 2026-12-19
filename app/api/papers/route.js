@@ -1,5 +1,6 @@
 // Newest journal articles for a batch of journals, from Crossref (the publishers' own metadata).
 import journals from '../../../data/journals.json';
+import { unstable_cache } from 'next/cache';
 
 export const maxDuration = 60;
 const byIssn = new Map();
@@ -17,9 +18,21 @@ export async function GET(req) {
   const q = (sp.get('q') || '').slice(0, 200);
   if (!issns.length || !DATE_RE.test(from || '') || !DATE_RE.test(to || '')) return Response.json({ error: 'bad request' }, { status: 400 });
 
+  try {
+    const data = await cachedLoad(issns.join(','), from, to, q);
+    return Response.json(data, { headers: { 'Cache-Control': 'public, s-maxage=21600, stale-while-revalidate=604800' } });
+  } catch (e) {
+    return Response.json({ error: e.message, items: [] }, { status: 502 });
+  }
+}
+
+// Crossref results are kept in Vercel's shared data cache for 6 hours, so every region
+// (and the daily warm-up) reuses them instead of asking Crossref again.
+async function load(issnList, from, to, q) {
+  const issns = issnList.split(',');
   const filter = [...issns.map(i => `issn:${i}`), `from-pub-date:${from}`, `until-pub-date:${to}`, 'type:journal-article'].join(',');
   const out = []; let cursor = '*'; let pages = 0; let total = 0;
-  try {
+  {
     while (pages < 8) {
       // Crossref does not allow sorting together with cursor paging, so the browser sorts.
       const p = new URLSearchParams({ filter, rows: '1000', cursor, select: 'DOI,title,container-title,ISSN,published,author,abstract,URL,is-referenced-by-count,license' });
@@ -55,8 +68,7 @@ export async function GET(req) {
       if (!m['next-cursor'] || (m.items || []).length < 1000) break;
       cursor = m['next-cursor'];
     }
-  } catch (e) {
-    return Response.json({ error: e.message, items: out }, { status: 502 });
   }
-  return Response.json({ items: out, total }, { headers: { 'Cache-Control': 'public, s-maxage=21600, stale-while-revalidate=604800' } });
+  return { items: out, total };
 }
+const cachedLoad = unstable_cache(load, ['crossref-batch-v1'], { revalidate: 21600 });
