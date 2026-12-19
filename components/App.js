@@ -11,7 +11,7 @@ const BATCH = 30;
 const LIB_KEY = 'statecraft-library-v1';
 const UI_KEY = 'statecraft-ui-v3';
 const ALL_Q = ['Q1', 'Q2', 'Q3', 'Q4'];
-const Brand = ({ className = '' }) => <div className={`brand ${className}`} aria-label="Statecraft"><span className="word">State<b>craft</b><i>.</i></span></div>;
+const Brand = ({ className = '' }) => <div className={`brand ${className}`} aria-label="the statecraft"><span className="word"><u>the</u>state<b>craft</b><i>.</i></span></div>;
 
 const isoDay = t => { const d = new Date(t); return new Date(d - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10); };
 const fmtDate = d => d ? new Date(d.length === 10 ? d + 'T12:00:00' : d).toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' }) : '';
@@ -499,7 +499,7 @@ function Footer({ onTab, onLibrary }) {
         </div>
       </div>
       <div className="foot-base">
-        <p>© {new Date().getFullYear()} Statecraft · Article data from Crossref. Rankings from SCImago 2025.</p>
+        <p>© {new Date().getFullYear()} the statecraft · Article data from Crossref. Rankings from SCImago 2025.</p>
         <a className="support" href="https://www.supportkori.com/misbu" target="_blank" rel="noopener noreferrer">Made with <svg viewBox="0 0 24 24" className="heart" aria-hidden="true"><path d="M2 9.5a5.5 5.5 0 0 1 9.6-3.7.6.6 0 0 0 .8 0A5.5 5.5 0 0 1 22 9.5c0 2.3-1.5 4-3 5.5l-5.5 5.3a2 2 0 0 1-3 0L5 15c-1.5-1.5-3-3.2-3-5.5" /></svg> · <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2v2M14 2v2M6 2v2M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1" /></svg> Support</a>
       </div>
     </footer>
