@@ -9,7 +9,9 @@ const NEWS_RANGES = [[1, 'Today'], [3, 'Last 3 days'], [7, 'Last week'], [30, 'L
 const QUARTILES = ['Q1', 'Q2', 'Q3', 'Q4'];
 const BATCH = 30;
 const LIB_KEY = 'statecraft-library-v1';
-const UI_KEY = 'statecraft-ui-v1';
+const UI_KEY = 'statecraft-ui-v2';
+const ALL_Q = ['Q1', 'Q2', 'Q3', 'Q4'];
+const Brand = ({ className = '' }) => <div className={`brand ${className}`} aria-label="Statecraft by Misbah"><span className="word">State<b>craft</b><i>.</i></span><small>by <em>Misbah</em></small></div>;
 
 const isoDay = t => { const d = new Date(t); return new Date(d - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10); };
 const fmtDate = d => d ? new Date(d.length === 10 ? d + 'T12:00:00' : d).toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' }) : '';
@@ -53,7 +55,7 @@ function useStored(key, initial) {
 }
 
 export default function App() {
-  const [ui, setUi] = useStored(UI_KEY, { tab: 'research', days: 30, newsDays: 3, quartiles: ['Q1'], sort: 'newest' });
+  const [ui, setUi] = useStored(UI_KEY, { tab: 'research', days: 30, newsDays: 3, quartiles: ALL_Q, sort: 'newest' });
   const [library, setLibrary] = useStored(LIB_KEY, { folders: [], items: [] });
   const tab = ui.tab;
   const set = patch => setUi(u => ({ ...u, ...patch }));
@@ -185,7 +187,7 @@ export default function App() {
     <div className="shell">
       <Backdrop />
       <aside className={`side ${sideOpen ? 'open' : ''}`}>
-        <div className="brand"><span>{APP_NAME}</span><small>by Misbah</small></div>
+        <Brand />
         <nav className="tabs" aria-label="Sections">
           <button aria-current={tab === 'research' ? 'page' : undefined} onClick={() => { set({ tab: 'research' }); setSideOpen(false); }}><Icon d="M4 5.5C6 4.5 8 4.5 10 6c2-1.5 4-1.5 6-.5V15c-2-1-4-1-6 .5-2-1.5-4-1.5-6-.5V5.5ZM10 6v9.5" />Journal research</button>
           <button aria-current={tab === 'news' ? 'page' : undefined} onClick={() => { set({ tab: 'news' }); setSideOpen(false); }}><Icon d="M4 4h10v12H5a1 1 0 0 1-1-1V4Zm10 3h2v8a1 1 0 0 1-1 1h-1M7 7h4M7 10h4M7 13h2" />World news</button>
@@ -237,9 +239,9 @@ export default function App() {
 
       <main className="main">
         <header className="top">
-          <div className="brand mbrand"><span>{APP_NAME}</span><small>by Misbah</small></div>
+          <Brand className="mbrand" />
           <button className="icon menu" aria-label="Filters" onClick={() => setSideOpen(o => !o)}><Icon d="M3.5 6h13M3.5 10h13M3.5 14h13" /></button>
-          <form className="search" onSubmit={e => { e.preventDefault(); setQuery(filter.trim()); setFilter(''); }}>
+          <form className="search" onSubmit={e => { e.preventDefault(); setQuery(filter.trim()); setFilter(''); if (filter.trim()) set({ quartiles: ALL_Q }); }}>
             <Icon d="M8.5 3.5a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm3.6 8.6 4.4 4.4" />
             <input id="filter" value={filter} onChange={e => setFilter(e.target.value)} placeholder={query ? `Searching “${query}”. Type to filter, Enter for a new search` : 'Filter what is shown. Press Enter to search all journals'} aria-label="Search" />
             {query && <button type="button" className="chipx" onClick={() => setQuery('')} title="Clear search">{query} ✕</button>}
@@ -268,10 +270,11 @@ export default function App() {
             {loading && visible.length < 6 && Array.from({ length: 6 }, (_, i) => <Skeleton key={'s' + i} />)}
           </div>
           {!loading && !visible.length && <div className="empty">
-            {base.length ? <>Nothing matches these filters. <button className="link" onClick={clearFilters}>Clear filters</button></> : tab === 'research' ? 'No articles in this period yet. Journals publish in batches, so try a longer period or add Q2.' : 'No stories found. Try a longer period.'}
+            {base.length ? <>Nothing matches these filters. <button className="link" onClick={clearFilters}>Clear filters</button></> : tab === 'research' ? 'No articles in this period yet. Journals publish in batches, so try a longer period or turn on more journal ranks.' : 'No stories found. Try a longer period.'}
           </div>}
           <div ref={sentinel} />
         </section>
+        <Footer onTab={t => { set({ tab: t }); window.scrollTo({ top: 0, behavior: 'smooth' }); }} onLibrary={() => setLibOpen(true)} />
       </main>
 
       {sideOpen && <div className="scrim sheet-scrim" onClick={() => setSideOpen(false)} />}
@@ -450,3 +453,42 @@ const Backdrop = () => (
     <svg viewBox="0 0 40 40" className="m m6"><path d="M20 6v28M10 34h20M8 12h24M8 12l-5 11h10Zm24 0-5 11h10Z" /></svg>
   </div>
 );
+
+const IN_PATH = 'M4.98 3.5C4.98 4.88 3.86 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.22 8h4.56v14H.22V8zm7.4 0h4.37v1.92h.06c.61-1.15 2.1-2.37 4.32-2.37 4.62 0 5.47 3.04 5.47 7v8.45h-4.55v-7.5c0-1.79-.03-4.09-2.49-4.09-2.5 0-2.88 1.95-2.88 3.96V22H7.62V8z';
+
+function Footer({ onTab, onLibrary }) {
+  return (
+    <footer className="foot">
+      <div className="foot-main">
+        <div className="foot-about">
+          <Brand />
+          <p>New research from the SCImago 2025 Political Science and International Relations journals, Q1 to Q4, with world news alongside. Free, with no sign-up.</p>
+        </div>
+        <a className="dev" href="https://linkedin.com/in/misbahrumman" target="_blank" rel="noopener noreferrer">
+          <div className="dev-row">
+            <img src="/misbah.jpg" alt="Photo of Misbah, the developer of Statecraft" width="48" height="48" />
+            <div><span className="dev-k">Developed by</span><strong>Misbah</strong></div>
+            <span className="li"><svg viewBox="0 0 22 22" aria-hidden="true"><path d={IN_PATH} fill="currentColor" stroke="none" /></svg>LinkedIn</span>
+          </div>
+          <p>Postgraduate student and Research Assistant at the Department of International Relations, University of Chittagong.</p>
+        </a>
+        <div className="foot-links">
+          <nav aria-label="Explore"><h2>Explore</h2><ul>
+            <li><button onClick={() => onTab('research')}>Journal research</button></li>
+            <li><button onClick={() => onTab('news')}>World news</button></li>
+            <li><button onClick={onLibrary}>My library</button></li>
+          </ul></nav>
+          <nav aria-label="Sources"><h2>Sources</h2><ul>
+            <li><a href="https://www.scimagojr.com/journalrank.php?category=3320" target="_blank" rel="noopener noreferrer">SCImago journal ranks</a></li>
+            <li><a href="https://www.crossref.org/" target="_blank" rel="noopener noreferrer">Crossref</a></li>
+            <li><a href="https://news.google.com/" target="_blank" rel="noopener noreferrer">Google News</a></li>
+          </ul></nav>
+        </div>
+      </div>
+      <div className="foot-base">
+        <p>© {new Date().getFullYear()} Statecraft · Article data from Crossref. Rankings from SCImago 2025.</p>
+        <a className="support" href="https://www.supportkori.com/misbu" target="_blank" rel="noopener noreferrer">Made with <svg viewBox="0 0 24 24" className="heart" aria-hidden="true"><path d="M2 9.5a5.5 5.5 0 0 1 9.6-3.7.6.6 0 0 0 .8 0A5.5 5.5 0 0 1 22 9.5c0 2.3-1.5 4-3 5.5l-5.5 5.3a2 2 0 0 1-3 0L5 15c-1.5-1.5-3-3.2-3-5.5" /></svg> · <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2v2M14 2v2M6 2v2M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1" /></svg> Support</a>
+      </div>
+    </footer>
+  );
+}
