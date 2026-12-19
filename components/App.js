@@ -9,9 +9,9 @@ const NEWS_RANGES = [[1, 'Today'], [3, 'Last 3 days'], [7, 'Last week'], [30, 'L
 const QUARTILES = ['Q1', 'Q2', 'Q3', 'Q4'];
 const BATCH = 30;
 const LIB_KEY = 'statecraft-library-v1';
-const UI_KEY = 'statecraft-ui-v2';
+const UI_KEY = 'statecraft-ui-v3';
 const ALL_Q = ['Q1', 'Q2', 'Q3', 'Q4'];
-const Brand = ({ className = '' }) => <div className={`brand ${className}`} aria-label="Statecraft by Misbah"><span className="word">State<b>craft</b><i>.</i></span><small>by <em>Misbah</em></small></div>;
+const Brand = ({ className = '' }) => <div className={`brand ${className}`} aria-label="Statecraft"><span className="word">State<b>craft</b><i>.</i></span></div>;
 
 const isoDay = t => { const d = new Date(t); return new Date(d - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10); };
 const fmtDate = d => d ? new Date(d.length === 10 ? d + 'T12:00:00' : d).toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' }) : '';
@@ -55,7 +55,7 @@ function useStored(key, initial) {
 }
 
 export default function App() {
-  const [ui, setUi] = useStored(UI_KEY, { tab: 'research', days: 30, newsDays: 3, quartiles: ALL_Q, sort: 'newest' });
+  const [ui, setUi] = useStored(UI_KEY, { tab: 'research', days: 7, newsDays: 7, quartiles: ALL_Q, sort: 'newest' });
   const [library, setLibrary] = useStored(LIB_KEY, { folders: [], items: [] });
   const tab = ui.tab;
   const set = patch => setUi(u => ({ ...u, ...patch }));
@@ -70,6 +70,7 @@ export default function App() {
   const [toast, setToast] = useState('');
   const [savePop, setSavePop] = useState(null);
   const [sideOpen, setSideOpen] = useState(false);
+  const [searchOpen, setSearchOpen] = useState(false);
 
   const flash = useCallback(m => { setToast(m); clearTimeout(flash.t); flash.t = setTimeout(() => setToast(''), 2400); }, []);
 
@@ -241,15 +242,29 @@ export default function App() {
         <header className="top">
           <Brand className="mbrand" />
           <button className="icon menu" aria-label="Filters" onClick={() => setSideOpen(o => !o)}><Icon d="M3.5 6h13M3.5 10h13M3.5 14h13" /></button>
-          <form className="search" onSubmit={e => { e.preventDefault(); setQuery(filter.trim()); setFilter(''); if (filter.trim()) set({ quartiles: ALL_Q }); }}>
+          <form className={`search ${searchOpen || query ? 'open' : ''}`} onSubmit={e => { e.preventDefault(); setQuery(filter.trim()); setFilter(''); if (filter.trim()) set({ quartiles: ALL_Q }); e.currentTarget.querySelector('input')?.blur(); }}>
             <Icon d="M8.5 3.5a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm3.6 8.6 4.4 4.4" />
-            <input id="filter" value={filter} onChange={e => setFilter(e.target.value)} placeholder={query ? `Searching “${query}”. Type to filter, Enter for a new search` : 'Filter what is shown. Press Enter to search all journals'} aria-label="Search" />
+            <input id="filter" value={filter} onChange={e => setFilter(e.target.value)} placeholder={query ? `Searching “${query}”. Type to filter, Enter for a new search` : 'Filter, or press Enter to search all journals'} aria-label="Search" />
             {query && <button type="button" className="chipx" onClick={() => setQuery('')} title="Clear search">{query} ✕</button>}
           </form>
-          <button className="libbtn" onClick={() => setLibOpen(true)}><Icon d="M6 3.5h8v13l-4-3-4 3v-13Z" />Library{library.items.length ? <span className="count">{library.items.length}</span> : null}</button>
+          <div className="tools">
+          <button className="icon searchbtn" aria-label="Search" aria-expanded={searchOpen} onClick={() => { setSearchOpen(o => !o); setTimeout(() => document.getElementById('filter')?.focus(), 50); }}><Icon d="M8.5 3.5a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm3.6 8.6 4.4 4.4" /></button>
+          <a className="supbtn" href="https://www.supportkori.com/misbu" target="_blank" rel="noopener noreferrer" title="Support Statecraft"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9.5a5.5 5.5 0 0 1 9.6-3.7.6.6 0 0 0 .8 0A5.5 5.5 0 0 1 22 9.5c0 2.3-1.5 4-3 5.5l-5.5 5.3a2 2 0 0 1-3 0L5 15c-1.5-1.5-3-3.2-3-5.5" /></svg><span>Support</span></a>
+          <button className="libbtn" onClick={() => setLibOpen(true)}><Icon d="M6 3.5h8v13l-4-3-4 3v-13Z" /><span className="lbl">Library</span>{library.items.length ? <span className="count">{library.items.length}</span> : null}</button>
+          </div>
         </header>
 
         <section className="content" key={tab}>
+          <div className="scope">
+            <button onClick={() => setSideOpen(true)} title="Change the period">
+              <Icon d="M4 6h12v10H4zM4 9h12M7 4v3M13 4v3" />
+              <span><b>{(rangeList.find(r => r[0] === days) || [0, `Last ${days} days`])[1]}</b> {spanLabel(days)}</span>
+            </button>
+            {tab === 'research' && <button onClick={() => setSideOpen(true)} title="Change journal ranks">
+              <Icon d="M5 15V9M10 15V5M15 15v-4" />
+              <span><b>{ui.quartiles.length === 4 ? 'Q1, Q2, Q3, Q4' : ui.quartiles.join(', ')}</b> {selectedJournals.length} journals</span>
+            </button>}
+          </div>
           <div className="status" aria-live="polite">
             {tab === 'research' ? <>
               {loading && <span className="prog"><span className="track"><span className="fill" style={{ width: `${pct}%` }} /></span>Reading {selectedJournals.length} journals… {pct}%</span>}
@@ -278,10 +293,9 @@ export default function App() {
 
       {sideOpen && <div className="scrim sheet-scrim" onClick={() => setSideOpen(false)} />}
       <nav className="bottombar" aria-label="App">
-        <button aria-current={tab === 'research' && !sideOpen ? 'page' : undefined} onClick={() => { set({ tab: 'research' }); setSideOpen(false); window.scrollTo({ top: 0, behavior: 'smooth' }); }}><Icon d="M4 5.5C6 4.5 8 4.5 10 6c2-1.5 4-1.5 6-.5V15c-2-1-4-1-6 .5-2-1.5-4-1.5-6-.5V5.5ZM10 6v9.5" /><span>Research</span></button>
         <button aria-current={tab === 'news' && !sideOpen ? 'page' : undefined} onClick={() => { set({ tab: 'news' }); setSideOpen(false); window.scrollTo({ top: 0, behavior: 'smooth' }); }}><Icon d="M4 4h10v12H5a1 1 0 0 1-1-1V4Zm10 3h2v8a1 1 0 0 1-1 1h-1M7 7h4M7 10h4M7 13h2" /><span>News</span></button>
+        <button className="bb-main" aria-current={tab === 'research' && !sideOpen ? 'page' : undefined} onClick={() => { set({ tab: 'research' }); setSideOpen(false); window.scrollTo({ top: 0, behavior: 'smooth' }); }}><Icon d="M4 5.5C6 4.5 8 4.5 10 6c2-1.5 4-1.5 6-.5V15c-2-1-4-1-6 .5-2-1.5-4-1.5-6-.5V5.5ZM10 6v9.5" /><span>Research</span></button>
         <button aria-current={sideOpen ? 'page' : undefined} onClick={() => setSideOpen(o => !o)}><Icon d="M3.5 6h13M6 10h8M8.5 14h3" /><span>Filters{topics.size ? ` · ${topics.size}` : ''}</span></button>
-        <button onClick={() => { setSideOpen(false); setLibOpen(true); }}><Icon d="M6 3.5h8v13l-4-3-4 3v-13Z" /><span>Library{library.items.length ? ` · ${library.items.length}` : ''}</span></button>
       </nav>
 
       {savePop && <SavePop pop={savePop} library={library} onClose={() => setSavePop(null)} onSave={f => { saveTo(savePop.it, f); setSavePop(null); }} onNewFolder={addFolder} />}
@@ -505,4 +519,10 @@ function Masonry({ children, min = 420, gap = 16 }) {
   const columns = Array.from({ length: cols }, () => []);
   items.forEach((c, i) => columns[i % cols].push(c));
   return <div className="list" ref={ref} style={{ '--cols': cols }}>{columns.map((c, i) => <div className="col" key={i}>{c}</div>)}</div>;
+}
+
+function spanLabel(days) {
+  const f = d => d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short' });
+  const to = new Date(); const from = new Date(Date.now() - (days - 1) * 864e5);
+  return days === 1 ? f(to) : `${f(from)} to ${f(to)}`;
 }

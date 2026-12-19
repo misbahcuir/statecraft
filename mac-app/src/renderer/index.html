@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https:; script-src 'self'; frame-src https: http:">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IGAIC Radar</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="side">
+    <div class="brand"><img class="mk mk-light" src="mark-teal.svg" alt=""><img class="mk mk-dark" src="mark-white.svg" alt=""><span>igaic radar</span></div>
+    <nav class="nav" aria-label="Sections">
+      <button data-tab="news" aria-current="page"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4h10v12H5a1 1 0 0 1-1-1V4Zm10 3h2v8a1 1 0 0 1-1 1h-1M7 7h4M7 10h4M7 13h2"/></svg>News</button>
+      <button data-tab="research"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 5.5C6 4.5 8 4.5 10 6c2-1.5 4-1.5 6-.5V15c-2-1-4-1-6 .5-2-1.5-4-1.5-6-.5V5.5ZM10 6v9.5"/></svg>Research</button>
+    </nav>
+    <div class="side-filters" id="side-filters">
+      <div class="fpanel">
+        <p class="fh">Coverage</p>
+        <div class="vlist" id="mode">
+          <button data-v="ai"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5v3M10 14.5v3M2.5 10h3M14.5 10h3M10 6.5 11.2 8.8 13.5 10l-2.3 1.2L10 13.5 8.8 11.2 6.5 10l2.3-1.2Z"/></svg>AI and politics</button>
+          <button data-v="ir"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3a7 7 0 1 1 0 14 7 7 0 0 1 0-14Zm-7 7h14M10 3c2 2 3 4.5 3 7s-1 5-3 7c-2-2-3-4.5-3-7s1-5 3-7Z"/></svg>All world politics</button>
+        </div>
+      </div>
+      <div class="fpanel" id="f-news">
+        <label class="fl">Outlets<select id="news-outlets"></select></label>
+        <label class="fl">Order<select id="news-sort"><option value="new">Newest</option><option value="top">Most covered</option></select></label>
+        <p class="fh">Topics</p>
+        <div class="vlist" id="news-themes"></div>
+      </div>
+      <div class="fpanel" id="f-research" hidden>
+        <p class="fh">Sources</p>
+        <div class="vlist" id="res-scope">
+          <button data-v="journals">Top journals</button>
+          <button data-v="s2">Semantic Scholar</button>
+          <button data-v="scholar">Google Scholar</button>
+        </div>
+        <label class="fl" id="ir-level-wrap" hidden>Journal rank (SCImago)<select id="ir-level"><option value="Q1">Q1 only</option><option value="Q2">Q1 and Q2</option><option value="Q4">All ranks</option></select></label>
+        <label class="fl">Journal<select id="res-journal"></select></label>
+        <label class="fl">Order<select id="res-sort"><option value="newest">Newest</option><option value="cited">Most cited</option></select></label>
+        <label class="check"><input type="checkbox" id="res-oa"> Free to read only</label>
+        <p class="fh">Topics</p>
+        <div class="vlist" id="res-presets"></div>
+      </div>
+    </div>
+    <div class="folders" id="side-folders" hidden></div>
+    <div class="side-foot">
+      <button id="open-settings" class="ghost"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 7.2a2.8 2.8 0 1 1 0 5.6 2.8 2.8 0 0 1 0-5.6Zm6.2 4.3 1.3 1-1.5 2.6-1.6-.5a6 6 0 0 1-1.5.9l-.3 1.6h-3l-.3-1.6a6 6 0 0 1-1.5-.9l-1.6.5L3 12.5l1.3-1a6 6 0 0 1 0-1.8L3 8.7l1.5-2.6 1.6.5a6 6 0 0 1 1.5-.9L7.9 4h3l.3 1.7c.6.2 1 .5 1.5.9l1.6-.5 1.5 2.6-1.3 1a6 6 0 0 1 0 1.8Z"/></svg>Settings</button>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="top">
+      <form id="search-form" class="search" autocomplete="off">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M8.5 3.5a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm3.6 8.6 4.4 4.4"/></svg>
+        <input id="q" type="search" placeholder="Search" aria-label="Search">
+      </form>
+      <div class="seg" id="range" role="group" aria-label="Time range"></div>
+      <button id="refresh" class="icon" title="Refresh (⌘R)" aria-label="Refresh"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M15.5 10a5.5 5.5 0 1 1-1.6-3.9M15.5 3.5v3h-3"/></svg></button>
+      <button data-tab="library" class="libbtn" title="Library (⌘3)"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3.5h8v13l-4-3-4 3v-13Z"/></svg>Library<span class="count" id="lib-count"></span></button>
+    </header>
+
+    <div class="content" id="content">
+      <!-- NEWS -->
+      <section id="news" class="view" aria-label="News">
+        <p class="status" id="news-status" aria-live="polite"></p>
+        <div id="lead" class="lead"></div>
+        <div class="words" id="news-words"></div>
+        <div id="news-list" class="list"></div>
+      </section>
+
+      <!-- RESEARCH -->
+      <section id="research" class="view" aria-label="Research" hidden>
+        <div class="progress" id="res-progress" hidden><div class="track"><div class="fill" id="res-fill"></div></div><span id="res-ptext"></span></div>
+        <p class="status" id="res-status" aria-live="polite"></p>
+        <div class="words" id="res-keywords"></div>
+        <div id="res-list" class="list"></div>
+      </section>
+
+      <!-- LIBRARY -->
+      <section id="library" class="view" aria-label="Library" hidden>
+        <div class="bar">
+          <h1 id="lib-title">All saved</h1>
+          <div class="bar-right">
+            <button class="btn" id="lib-zotero-all" hidden>Send this folder to Zotero</button>
+            <button class="btn" id="lib-rename" hidden>Rename folder</button>
+            <button class="btn danger" id="lib-delete" hidden>Delete folder</button>
+          </div>
+        </div>
+        <div id="lib-list" class="list"></div>
+      </section>
+    </div>
+  </div>
+
+  <!-- READER -->
+  <aside class="reader" id="reader" aria-label="Reader" hidden>
+    <div class="rbar">
+      <button class="icon" id="r-back" title="Back" aria-label="Back"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12 4.5 6.5 10l5.5 5.5"/></svg></button>
+      <button class="icon" id="r-fwd" title="Forward" aria-label="Forward"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m8 4.5 5.5 5.5L8 15.5"/></svg></button>
+      <button class="icon" id="r-reload" title="Reload" aria-label="Reload"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M15.5 10a5.5 5.5 0 1 1-1.6-3.9M15.5 3.5v3h-3"/></svg></button>
+      <div class="rtitle"><strong id="r-title"></strong><span id="r-host"></span></div>
+      <button class="btn" id="r-save">Save</button>
+      <button class="btn" id="r-browser">Open in Chrome</button>
+      <button class="icon" id="r-close" title="Close (Esc)" aria-label="Close reader"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15"/></svg></button>
+    </div>
+    <div class="rload" id="r-load"></div>
+    <webview id="webview" partition="persist:reader" src="about:blank" allowpopups></webview>
+  </aside>
+</div>
+
+<!-- Save popover -->
+<div class="pop" id="pop" role="dialog" aria-label="Save" hidden>
+  <p class="pop-title" id="pop-title"></p>
+  <label>Library folder
+    <select id="pop-folder"></select>
+  </label>
+  <div class="pop-row"><button class="btn primary" id="pop-lib">Save to Library</button><span class="note" id="pop-lib-note"></span></div>
+  <hr>
+  <label>Zotero folder
+    <select id="pop-zfolder"><option>Loading…</option></select>
+  </label>
+  <div class="pop-row"><button class="btn" id="pop-zot">Save to Zotero</button><span class="note" id="pop-z-note"></span></div>
+</div>
+
+<div class="toast" id="toast" role="status" hidden></div>
+
+<dialog id="settings">
+  <form method="dialog" id="settings-form">
+    <h2>Settings</h2>
+    <fieldset class="appear">
+      <legend>Appearance</legend>
+      <label><input type="radio" name="appearance" value="system"> Match my Mac</label>
+      <label><input type="radio" name="appearance" value="light"> Light</label>
+      <label><input type="radio" name="appearance" value="dark"> Dark</label>
+    </fieldset>
+    <label>Your email, sent only to Crossref so it answers faster (optional)<input id="s-email" type="email"></label>
+    <label>Semantic Scholar API key, for higher limits (optional, free from semanticscholar.org)<input id="s-s2Key"></label>
+    <h3>Journals in “Top journals”</h3>
+    <div id="s-journals" class="jlist"></div>
+    <div class="row">
+      <input id="s-jfind" placeholder="Add a journal by name, e.g. Policy Studies Journal">
+      <button type="button" class="btn" id="s-jfind-btn">Find</button>
+      <button type="button" class="btn" id="s-jreset">Reset list</button>
+    </div>
+    <div id="s-jresults" class="jlist"></div>
+    <div class="row end">
+      <button value="cancel" class="btn">Close</button>
+      <button id="s-save" value="save" class="btn primary">Save</button>
+    </div>
+  </form>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>

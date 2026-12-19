@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><feed xmlns="http://www.w3.org/2005/Atom" xmlns:arxiv="http://arxiv.org/schemas/atom">
+<entry><id>http://arxiv.org/abs/2612.01234v1</id><published>TODAYT10:00:00Z</published><title>International Cooperation on Frontier AI Safety: A Comparative Study</title><summary>We compare AI safety institutes across 12 countries and propose a cooperation framework.</summary><author><name>C. Researcher</name></author><author><name>D. Scholar</name></author><link href="http://arxiv.org/abs/2612.01234v1" rel="alternate" type="text/html"/><link title="pdf" href="http://arxiv.org/pdf/2612.01234v1" rel="related" type="application/pdf"/><category term="cs.CY"/><category term="cs.AI"/></entry>
+</feed>

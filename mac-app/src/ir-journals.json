@@ -1,0 +1,6631 @@
+[
+{
+"name": "American Journal of Political Science",
+"issn": [
+"0092-5853",
+"1540-5907"
+],
+"publisher": "Wiley-Blackwell Publishing Ltd",
+"q": "Q1",
+"rank": 1
+},
+{
+"name": "American Political Science Review",
+"issn": [
+"1537-5943",
+"0003-0554"
+],
+"publisher": "Cambridge University Press",
+"q": "Q1",
+"rank": 2
+},
+{
+"name": "Political Analysis",
+"issn": [
+"1047-1987",
+"1476-4989"
+],
+"publisher": "Cambridge University Press",
+"q": "Q1",
+"rank": 3
+},
+{
+"name": "International Security",
+"issn": [
+"1531-4804",
+"0162-2889"
+],
+"publisher": "MIT Press",
+"q": "Q1",
+"rank": 4
+},
+{
+"name": "British Journal of Political Science",
+"issn": [
+"0007-1234",
+"1469-2112"
+],
+"publisher": "Cambridge University Press",
+"q": "Q1",
+"rank": 5
+},
+{
+"name": "World Politics",
+"issn": [
+"0043-8871",
+"1086-3338"
+],
+"publisher": "Johns Hopkins University Press",
+"q": "Q1",
+"rank": 6
+},
+{
+"name": "International Organization",
+"issn": [
+"1531-5088",
+"0020-8183"
+],
+"publisher": "Cambridge University Press",
+"q": "Q1",
+"rank": 7
+},
+{
+"name": "Perspectives on Politics",
+"issn": [
+"1537-5927",
+"1541-0986"
+],
+"publisher": "Cambridge University Press",
+"q": "Q1",
+"rank": 8
+},
+{
+"name": "West European Politics",
+"issn": [
+"0140-2382",
+"1743-9655"
+],
+"publisher": "Routledge",
+"q": "Q1",
+"rank": 9
+},
+{
+"name": "Political Science Research and Methods",
+"issn": [
+"2049-8470",
+"2049-8489"
+],
+"publisher": "Cambridge University Press",
+"q": "Q1",
+"rank": 10
+},
+{
+"name": "Review of International Political Economy",
+"issn": [
+"0969-2290",
+"1466-4526"
+],
+"publisher": "Routledge",
+"q": "Q1",
+"rank": 11
+},
+{
+"name": "Journal of Peace Research",
+"issn": [
+"0022-3433",
+"1460-3578"
+],
+"publisher": "SAGE Publications Ltd",
+"q": "Q1",
+"rank": 12
+},
+{
+"name": "Contemporary Security Policy",
+"issn": [
+"1743-8764",
+"1352-3260"
+],
+"publisher": "Routledge",
+"q": "Q1",
+"rank": 13
+},
+{
+"name": "Journal of European Public Policy",
+"issn": [
+"1466-4429",
+"1350-1763"
+],
+"publisher": "Routledge",
+"q": "Q1",
+"rank": 14
+},
+{
+"name": "Review of International Organizations",
+"issn": [
+"1559-744X",
+"1559-7431"
+],
+"publisher": "Springer",
+"q": "Q1",
+"rank": 15
+},
+{
+"name": "Philosophy and Public Affairs",
+"issn": [
+"1088-4963",
+"0048-3915"
+],
+"publisher": "Wiley-Blackwell Publishing Ltd",
+"q": "Q1",
+"rank": 16
+},
+{
+"name": "International Affairs",
+"issn": [
+"1468-2346",
+"0020-5850"
+],
+"publisher": "Wiley-Blackwell",
+"q": "Q1",
+"rank": 17
+},
+{
+"name": "Electoral Studies",
+"issn": [
+"0261-3794"
+],
+"publisher": "Elsevier B.V.",
+"q": "Q1",
+"rank": 18
+},
+{
+"name": "Political Psychology",
+"issn": [
+"0162-895X",
+"1467-9221"
+],
+"publisher": "Wiley-Blackwell Publishing Ltd",
+"q": "Q1",
+"rank": 19
+},
+{
+"name": "Journal of Conflict Resolution",
+"issn": [
+"1552-8766",
+"0022-0027"
+],
+"publisher": "SAGE Publications Inc.",
+"q": "Q1",
+"rank": 20
+},
+{
+"name": "Democratization",
+"issn": [
+"1351-0347",
+"1743-890X"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q1",
+"rank": 21
+},
+{
+"name": "New Political Economy",
+"issn": [
+"1469-9923",
+"1356-3467"
+],
+"publisher": "Routledge",
+"q": "Q1",
+"rank": 22
+},
+{
+"name": "Journal of Common Market Studies",
+"issn": [
+"1468-5965",
+"0021-9886"
+],
+"publisher": "Wiley-Blackwell Publishing Ltd",
+"q": "Q1",
+"rank": 23
+},
+{
+"name": "Quarterly Journal of Political Science",
+"issn": [
+"1554-0634",
+"1554-0626"
+],
+"publisher": "Now Publishers Inc",
+"q": "Q1",
+"rank": 24
+},
+{
+"name": "European Journal of International Relations",
+"issn": [
+"1460-3713",
+"1354-0661"
+],
+"publisher": "SAGE Publications Ltd",
+"q": "Q1",
+"rank": 25
+},
+{
+"name": "European Political Science Review",
+"issn": [
+"1755-7739",
+"1755-7747"
+],
+"publisher": "Cambridge University Press",
+"q": "Q1",
+"rank": 26
+},
+{
+"name": "China Quarterly",
+"issn": [
+"0305-7410",
+"1468-2648"
+],
+"publisher": "Cambridge University Press",
+"q": "Q1",
+"rank": 27
+},
+{
+"name": "Geopolitics",
+"issn": [
+"1465-0045",
+"1557-3028"
+],
+"publisher": "Routledge",
+"q": "Q1",
+"rank": 28
+},
+{
+"name": "Post-Soviet Affairs",
+"issn": [
+"1060-586X"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q1",
+"rank": 29
+},
+{
+"name": "European Security",
+"issn": [
+"1746-1545",
+"0966-2839"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q1",
+"rank": 30
+},
+{
+"name": "Global Environmental Politics",
+"issn": [
+"1526-3800"
+],
+"publisher": "MIT Press",
+"q": "Q1",
+"rank": 31
+},
+{
+"name": "International Studies Quarterly",
+"issn": [
+"1468-2478",
+"0020-8833"
+],
+"publisher": "Oxford University Press",
+"q": "Q1",
+"rank": 32
+},
+{
+"name": "International Studies Review",
+"issn": [
+"1521-9488",
+"1468-2486"
+],
+"publisher": "Oxford University Press",
+"q": "Q1",
+"rank": 33
+},
+{
+"name": "Review of International Studies",
+"issn": [
+"1469-9044",
+"0260-2105"
+],
+"publisher": "Cambridge University Press",
+"q": "Q1",
+"rank": 34
+},
+{
+"name": "Security Studies",
+"issn": [
+"1556-1852",
+"0963-6412"
+],
+"publisher": "Routledge",
+"q": "Q1",
+"rank": 35
+},
+{
+"name": "British Journal of Politics and International Relations",
+"issn": [
+"1369-1481",
+"1467-856X"
+],
+"publisher": "SAGE Publications Inc.",
+"q": "Q1",
+"rank": 36
+},
+{
+"name": "Journal of European Integration",
+"issn": [
+"0703-6337",
+"1477-2280"
+],
+"publisher": "Routledge",
+"q": "Q1",
+"rank": 37
+},
+{
+"name": "Politics and Society",
+"issn": [
+"0032-3292",
+"1552-7514"
+],
+"publisher": "SAGE Publications Inc.",
+"q": "Q1",
+"rank": 38
+},
+{
+"name": "Research and Politics",
+"issn": [
+"2053-1680"
+],
+"publisher": "SAGE Publications Ltd",
+"q": "Q1",
+"rank": 39
+},
+{
+"name": "Policy and Society",
+"issn": [
+"1839-3373",
+"1449-4035"
+],
+"publisher": "Oxford University Press",
+"q": "Q1",
+"rank": 40
+},
+{
+"name": "Journal of Chinese Political Science",
+"issn": [
+"1080-6954",
+"1874-6357"
+],
+"publisher": "Springer Netherlands",
+"q": "Q1",
+"rank": 41
+},
+{
+"name": "Asian Economic Policy Review",
+"issn": [
+"1832-8105",
+"1748-3131"
+],
+"publisher": "Wiley-Blackwell Publishing Ltd",
+"q": "Q1",
+"rank": 42
+},
+{
+"name": "Chinese Journal of International Politics",
+"issn": [
+"1750-8924",
+"1750-8916"
+],
+"publisher": "Oxford University Press",
+"q": "Q1",
+"rank": 43
+},
+{
+"name": "Journal of Genocide Research",
+"issn": [
+"1462-3528",
+"1469-9494"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q1",
+"rank": 44
+},
+{
+"name": "Earth System Governance",
+"issn": [
+"2589-8116"
+],
+"publisher": "Elsevier B.V.",
+"q": "Q1",
+"rank": 45
+},
+{
+"name": "European Union Politics",
+"issn": [
+"1741-2757",
+"1465-1165"
+],
+"publisher": "SAGE Publications Ltd",
+"q": "Q1",
+"rank": 46
+},
+{
+"name": "International Political Science Review",
+"issn": [
+"0192-5121",
+"1460-373X"
+],
+"publisher": "SAGE Publications Ltd",
+"q": "Q1",
+"rank": 47
+},
+{
+"name": "Terrorism and Political Violence",
+"issn": [
+"1556-1836",
+"0954-6553"
+],
+"publisher": "Routledge",
+"q": "Q1",
+"rank": 48
+},
+{
+"name": "Global Studies Quarterly",
+"issn": [
+"2634-3797"
+],
+"publisher": "Oxford University Press",
+"q": "Q1",
+"rank": 49
+},
+{
+"name": "Journal of International Relations and Development",
+"issn": [
+"1408-6980",
+"1581-1980"
+],
+"publisher": "Palgrave Macmillan Ltd.",
+"q": "Q1",
+"rank": 50
+},
+{
+"name": "Conflict Management and Peace Science",
+"issn": [
+"0738-8942",
+"1549-9219"
+],
+"publisher": "SAGE Publications Inc.",
+"q": "Q1",
+"rank": 51
+},
+{
+"name": "European Journal of International Law",
+"issn": [
+"0938-5428",
+"1464-3596"
+],
+"publisher": "Oxford University Press",
+"q": "Q1",
+"rank": 52
+},
+{
+"name": "Behavioural Public Policy",
+"issn": [
+"2398-0648",
+"2398-063X"
+],
+"publisher": "Cambridge University Press",
+"q": "Q1",
+"rank": 53
+},
+{
+"name": "Journal of Political Ecology",
+"issn": [
+"1073-0451"
+],
+"publisher": "University of Arizona Libraries",
+"q": "Q1",
+"rank": 54
+},
+{
+"name": "World Trade Review",
+"issn": [
+"1474-7456",
+"1475-3138"
+],
+"publisher": "Cambridge University Press",
+"q": "Q1",
+"rank": 55
+},
+{
+"name": "Common Market Law Review",
+"issn": [
+"0165-0750",
+"1875-8320"
+],
+"publisher": "Kluwer Law International",
+"q": "Q1",
+"rank": 56
+},
+{
+"name": "International Theory",
+"issn": [
+"1752-9727",
+"1752-9719"
+],
+"publisher": "Cambridge University Press",
+"q": "Q1",
+"rank": 57
+},
+{
+"name": "German Politics",
+"issn": [
+"0964-4008",
+"1743-8993"
+],
+"publisher": "Routledge",
+"q": "Q1",
+"rank": 58
+},
+{
+"name": "European Journal of Political Economy",
+"issn": [
+"0176-2680"
+],
+"publisher": "Elsevier B.V.",
+"q": "Q1",
+"rank": 59
+},
+{
+"name": "Contemporary Southeast Asia",
+"issn": [
+"0129-797X"
+],
+"publisher": "ISEAS - Yusof Ishak Institute",
+"q": "Q1",
+"rank": 60
+},
+{
+"name": "Journal of Contemporary China",
+"issn": [
+"1067-0564",
+"1469-9400"
+],
+"publisher": "Routledge",
+"q": "Q1",
+"rank": 61
+},
+{
+"name": "Acta Politica",
+"issn": [
+"1741-1416",
+"0001-6810"
+],
+"publisher": "Palgrave Macmillan",
+"q": "Q1",
+"rank": 62
+},
+{
+"name": "Latin American Politics and Society",
+"issn": [
+"1548-2456",
+"1531-426X"
+],
+"publisher": "Cambridge University Press",
+"q": "Q1",
+"rank": 63
+},
+{
+"name": "Security Dialogue",
+"issn": [
+"1460-3640",
+"0967-0106"
+],
+"publisher": "SAGE Publications Ltd",
+"q": "Q1",
+"rank": 64
+},
+{
+"name": "East European Politics",
+"issn": [
+"2159-9165",
+"2159-9173"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q1",
+"rank": 65
+},
+{
+"name": "International Environmental Agreements: Politics, Law and Economics",
+"issn": [
+"1567-9764",
+"1573-1553"
+],
+"publisher": "Springer Netherlands",
+"q": "Q1",
+"rank": 66
+},
+{
+"name": "Politics",
+"issn": [
+"1467-9256",
+"0263-3957"
+],
+"publisher": "SAGE Publications Inc.",
+"q": "Q1",
+"rank": 67
+},
+{
+"name": "Cooperation and Conflict",
+"issn": [
+"0010-8367",
+"1460-3691"
+],
+"publisher": "SAGE Publications Ltd",
+"q": "Q1",
+"rank": 68
+},
+{
+"name": "Swiss Political Science Review",
+"issn": [
+"1424-7755",
+"1662-6370"
+],
+"publisher": "Wiley-Blackwell",
+"q": "Q1",
+"rank": 69
+},
+{
+"name": "International Relations of the Asia-Pacific",
+"issn": [
+"1470-4838",
+"1470-482X"
+],
+"publisher": "Oxford University Press",
+"q": "Q1",
+"rank": 70
+},
+{
+"name": "Leiden Journal of International Law",
+"issn": [
+"0922-1565",
+"1478-9698"
+],
+"publisher": "Cambridge University Press",
+"q": "Q1",
+"rank": 71
+},
+{
+"name": "Review of Policy Research",
+"issn": [
+"1541-132X",
+"1541-1338"
+],
+"publisher": "Wiley-Blackwell Publishing Ltd",
+"q": "Q1",
+"rank": 72
+},
+{
+"name": "Comparative European Politics",
+"issn": [
+"1740-388X",
+"1472-4790"
+],
+"publisher": "Palgrave Macmillan Ltd.",
+"q": "Q1",
+"rank": 73
+},
+{
+"name": "Critical Studies on Terrorism",
+"issn": [
+"1753-9153",
+"1753-9161"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q1",
+"rank": 74
+},
+{
+"name": "World Economy",
+"issn": [
+"0378-5920",
+"1467-9701"
+],
+"publisher": "Wiley-Blackwell Publishing Ltd",
+"q": "Q1",
+"rank": 75
+},
+{
+"name": "Territory, Politics, Governance",
+"issn": [
+"2162-268X",
+"2162-2671"
+],
+"publisher": "Routledge",
+"q": "Q1",
+"rank": 76
+},
+{
+"name": "Journal of Strategic Studies",
+"issn": [
+"0140-2390",
+"1743-937X"
+],
+"publisher": "Routledge",
+"q": "Q1",
+"rank": 77
+},
+{
+"name": "Information Society",
+"issn": [
+"0197-2243",
+"1087-6537"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q1",
+"rank": 78
+},
+{
+"name": "Revista de Ciencia Politica",
+"issn": [
+"0718-090X",
+"0716-1417"
+],
+"publisher": "Pontificia Universidad Catolica de Chile",
+"q": "Q1",
+"rank": 79
+},
+{
+"name": "European Journal of International Security",
+"issn": [
+"2057-5637",
+"2057-5645"
+],
+"publisher": "Cambridge University Press",
+"q": "Q1",
+"rank": 80
+},
+{
+"name": "American Journal of International Law",
+"issn": [
+"2161-7953",
+"0002-9300"
+],
+"publisher": "Cambridge University Press",
+"q": "Q1",
+"rank": 81
+},
+{
+"name": "European Journal of Politics and Gender",
+"issn": [
+"2515-1096",
+"2515-1088"
+],
+"publisher": "Bristol University Press",
+"q": "Q1",
+"rank": 82
+},
+{
+"name": "Global Social Challenges Journal",
+"issn": [
+"2752-3349"
+],
+"publisher": "Policy Press",
+"q": "Q1",
+"rank": 83
+},
+{
+"name": "IIC International Review of Intellectual Property and Competition Law",
+"issn": [
+"0018-9855",
+"2195-0237"
+],
+"publisher": "Springer International Publishing AG",
+"q": "Q1",
+"rank": 84
+},
+{
+"name": "International Relations",
+"issn": [
+"1741-2862",
+"0047-1178"
+],
+"publisher": "SAGE Publications Ltd",
+"q": "Q1",
+"rank": 85
+},
+{
+"name": "Contemporary Politics",
+"issn": [
+"1469-3631",
+"1356-9775"
+],
+"publisher": "Routledge",
+"q": "Q1",
+"rank": 86
+},
+{
+"name": "Water Alternatives",
+"issn": [
+"1965-0175"
+],
+"publisher": "Water Alternatives Association",
+"q": "Q1",
+"rank": 87
+},
+{
+"name": "Journal of World Investment and Trade",
+"issn": [
+"1660-7112",
+"2211-9000"
+],
+"publisher": "Brill Academic Publishers",
+"q": "Q1",
+"rank": 88
+},
+{
+"name": "International and Comparative Law Quarterly",
+"issn": [
+"0020-5893",
+"1471-6895"
+],
+"publisher": "Cambridge University Press",
+"q": "Q1",
+"rank": 89
+},
+{
+"name": "Journal of Politics in Latin America",
+"issn": [
+"1868-4890",
+"1866-802X"
+],
+"publisher": "SAGE Publications Inc.",
+"q": "Q1",
+"rank": 90
+},
+{
+"name": "Washington Quarterly",
+"issn": [
+"1530-9177",
+"0163-660X"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q1",
+"rank": 91
+},
+{
+"name": "Cambridge Review of International Affairs",
+"issn": [
+"0955-7571",
+"1474-449X"
+],
+"publisher": "Routledge",
+"q": "Q1",
+"rank": 92
+},
+{
+"name": "Nations and Nationalism",
+"issn": [
+"1469-8129",
+"1354-5078"
+],
+"publisher": "Wiley-Blackwell Publishing Ltd",
+"q": "Q1",
+"rank": 93
+},
+{
+"name": "Australian Journal of International Affairs",
+"issn": [
+"1035-7718",
+"1465-332X"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q1",
+"rank": 94
+},
+{
+"name": "Journal of Chinese Governance",
+"issn": [
+"2381-2354",
+"2381-2346"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q1",
+"rank": 95
+},
+{
+"name": "Journal of Legislative Studies",
+"issn": [
+"1357-2334",
+"1743-9337"
+],
+"publisher": "Routledge",
+"q": "Q1",
+"rank": 96
+},
+{
+"name": "Foreign Policy Analysis",
+"issn": [
+"1743-8594",
+"1743-8586"
+],
+"publisher": "Oxford University Press",
+"q": "Q1",
+"rank": 97
+},
+{
+"name": "State Politics and Policy Quarterly",
+"issn": [
+"1532-4400",
+"1946-1607"
+],
+"publisher": "Cambridge University Press",
+"q": "Q1",
+"rank": 98
+},
+{
+"name": "Policy Studies",
+"issn": [
+"1470-1006",
+"0144-2872"
+],
+"publisher": "Routledge",
+"q": "Q1",
+"rank": 99
+},
+{
+"name": "Chinese Political Science Review",
+"issn": [
+"2365-4252",
+"2365-4244"
+],
+"publisher": "Springer International Publishing",
+"q": "Q1",
+"rank": 100
+},
+{
+"name": "Journal of the Japanese and International Economies",
+"issn": [
+"0889-1583",
+"1095-8681"
+],
+"publisher": "Academic Press Inc.",
+"q": "Q1",
+"rank": 101
+},
+{
+"name": "European Policy Analysis",
+"issn": [
+"2380-6567"
+],
+"publisher": "John Wiley and Sons Ltd",
+"q": "Q1",
+"rank": 102
+},
+{
+"name": "European Business Organization Law Review",
+"issn": [
+"1741-6205",
+"1566-7529"
+],
+"publisher": "Springer International Publishing AG",
+"q": "Q1",
+"rank": 103
+},
+{
+"name": "Critical Social Policy",
+"issn": [
+"0261-0183",
+"1461-703X"
+],
+"publisher": "SAGE Publications Ltd",
+"q": "Q1",
+"rank": 104
+},
+{
+"name": "Journal of Law and Courts",
+"issn": [
+"2164-6589",
+"2164-6570"
+],
+"publisher": "Cambridge University Press",
+"q": "Q1",
+"rank": 105
+},
+{
+"name": "European Journal of Political Theory",
+"issn": [
+"1741-2730",
+"1474-8851"
+],
+"publisher": "SAGE Publications Ltd",
+"q": "Q1",
+"rank": 106
+},
+{
+"name": "Policy Design and Practice",
+"issn": [
+"2574-1292"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q1",
+"rank": 107
+},
+{
+"name": "Journal for Deradicalization",
+"issn": [
+"2363-9849"
+],
+"publisher": "German Institute on Radicalization and De-Radicalization Studies (GIRDS)",
+"q": "Q1",
+"rank": 108
+},
+{
+"name": "Teoria y Realidad Constitucional",
+"issn": [
+"1139-5583",
+"2174-8950"
+],
+"publisher": "Universidad Nacional de Educacion a Distancia (UNED)",
+"q": "Q1",
+"rank": 109
+},
+{
+"name": "De Jure: Jurnal Hukum dan Syar'iah",
+"issn": [
+"2085-1618",
+"2528-1658"
+],
+"publisher": "Maulana Malik Ibrahim State Islamic University of Malang",
+"q": "Q1",
+"rank": 110
+},
+{
+"name": "Journal of Refugee Studies",
+"issn": [
+"0951-6328",
+"1471-6925"
+],
+"publisher": "Oxford University Press",
+"q": "Q1",
+"rank": 111
+},
+{
+"name": "Journal of Current Southeast Asian Affairs",
+"issn": [
+"1868-4882",
+"1868-1034"
+],
+"publisher": "SAGE Publications Ltd",
+"q": "Q1",
+"rank": 112
+},
+{
+"name": "Journal of Political Ideologies",
+"issn": [
+"1356-9317",
+"1469-9613"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q1",
+"rank": 113
+},
+{
+"name": "Volksgeist: Jurnal Ilmu Hukum dan Konstitusi",
+"issn": [
+"2615-174X",
+"2615-5648"
+],
+"publisher": "Universitas Islam Negeri Profesor Kiai Haji Saifuddin Zuhri Purwokerto",
+"q": "Q1",
+"rank": 114
+},
+{
+"name": "Journal of Intervention and Statebuilding",
+"issn": [
+"1750-2977",
+"1750-2985"
+],
+"publisher": "Routledge",
+"q": "Q1",
+"rank": 115
+},
+{
+"name": "Media, War and Conflict",
+"issn": [
+"1750-6352",
+"1750-6360"
+],
+"publisher": "SAGE Publications Ltd",
+"q": "Q1",
+"rank": 116
+},
+{
+"name": "Journal of Cybersecurity",
+"issn": [
+"2057-2093"
+],
+"publisher": "Oxford University Press",
+"q": "Q1",
+"rank": 117
+},
+{
+"name": "Millennium: Journal of International Studies",
+"issn": [
+"0305-8298",
+"1477-9021"
+],
+"publisher": "SAGE Publications Ltd",
+"q": "Q1",
+"rank": 118
+},
+{
+"name": "Refugee Survey Quarterly",
+"issn": [
+"1471-695X",
+"1020-4067"
+],
+"publisher": "Oxford University Press",
+"q": "Q1",
+"rank": 119
+},
+{
+"name": "Turkish Studies",
+"issn": [
+"1468-3849",
+"1743-9663"
+],
+"publisher": "Routledge",
+"q": "Q1",
+"rank": 120
+},
+{
+"name": "Daedalus",
+"issn": [
+"0011-5266",
+"1548-6192"
+],
+"publisher": "MIT Press",
+"q": "Q1",
+"rank": 121
+},
+{
+"name": "Political Research Exchange",
+"issn": [
+"2474-736X"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q1",
+"rank": 122
+},
+{
+"name": "Entrepreneurial Business and Economics Review",
+"issn": [
+"2353-883X",
+"2353-8821"
+],
+"publisher": "Cracow University of Economics",
+"q": "Q1",
+"rank": 123
+},
+{
+"name": "Political Studies Review",
+"issn": [
+"1478-9299",
+"1478-9302"
+],
+"publisher": "SAGE Publications Ltd",
+"q": "Q1",
+"rank": 124
+},
+{
+"name": "Citizenship Studies",
+"issn": [
+"1469-3593",
+"1362-1025"
+],
+"publisher": "Routledge",
+"q": "Q1",
+"rank": 125
+},
+{
+"name": "Studies in Conflict and Terrorism",
+"issn": [
+"1521-0731",
+"1057-610X"
+],
+"publisher": "Routledge",
+"q": "Q1",
+"rank": 126
+},
+{
+"name": "Behavioral Sciences of Terrorism and Political Aggression",
+"issn": [
+"1943-4480",
+"1943-4472"
+],
+"publisher": "Routledge",
+"q": "Q1",
+"rank": 127
+},
+{
+"name": "Ethnopolitics",
+"issn": [
+"1744-9057",
+"1744-9065"
+],
+"publisher": "Routledge",
+"q": "Q1",
+"rank": 128
+},
+{
+"name": "International Spectator",
+"issn": [
+"1751-9721",
+"0393-2729"
+],
+"publisher": "Routledge",
+"q": "Q1",
+"rank": 129
+},
+{
+"name": "Yearbook of European Law",
+"issn": [
+"2045-0044",
+"0263-3264"
+],
+"publisher": "Oxford University Press",
+"q": "Q1",
+"rank": 130
+},
+{
+"name": "Foreign Affairs",
+"issn": [
+"0015-7120"
+],
+"publisher": "Council on Foreign Relations, Inc.",
+"q": "Q1",
+"rank": 131
+},
+{
+"name": "Asian Business and Management",
+"issn": [
+"1472-4782",
+"1476-9328"
+],
+"publisher": "Palgrave Macmillan Ltd.",
+"q": "Q1",
+"rank": 132
+},
+{
+"name": "European Foreign Affairs Review",
+"issn": [
+"1875-8223",
+"1384-6299"
+],
+"publisher": "Kluwer Law International",
+"q": "Q1",
+"rank": 133
+},
+{
+"name": "Global Policy",
+"issn": [
+"1758-5899",
+"1758-5880"
+],
+"publisher": "John Wiley and Sons Ltd",
+"q": "Q1",
+"rank": 134
+},
+{
+"name": "Journal of Borderlands Studies",
+"issn": [
+"2159-1229",
+"0886-5655"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q1",
+"rank": 135
+},
+{
+"name": "Capitalism, Nature, Socialism",
+"issn": [
+"1045-5752",
+"1548-3290"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q1",
+"rank": 136
+},
+{
+"name": "European Political Science",
+"issn": [
+"1682-0983",
+"1680-4333"
+],
+"publisher": "Cambridge University Press",
+"q": "Q1",
+"rank": 137
+},
+{
+"name": "European Politics and Society",
+"issn": [
+"2374-5126",
+"2374-5118"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q1",
+"rank": 138
+},
+{
+"name": "Mediterranean Politics",
+"issn": [
+"1743-9418",
+"1362-9395"
+],
+"publisher": "Routledge",
+"q": "Q1",
+"rank": 139
+},
+{
+"name": "Review of African Political Economy",
+"issn": [
+"0305-6244",
+"1740-1720"
+],
+"publisher": "Routledge",
+"q": "Q1",
+"rank": 140
+},
+{
+"name": "Social Policy and Society",
+"issn": [
+"1475-3073",
+"1474-7464"
+],
+"publisher": "Cambridge University Press",
+"q": "Q1",
+"rank": 141
+},
+{
+"name": "International Interactions",
+"issn": [
+"0305-0629",
+"1547-7444"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q1",
+"rank": 142
+},
+{
+"name": "Small Wars and Insurgencies",
+"issn": [
+"1743-9558",
+"0959-2318"
+],
+"publisher": "Routledge",
+"q": "Q1",
+"rank": 143
+},
+{
+"name": "Commonwealth and Comparative Politics",
+"issn": [
+"1743-9094",
+"1466-2043"
+],
+"publisher": "Routledge",
+"q": "Q1",
+"rank": 144
+},
+{
+"name": "Survival",
+"issn": [
+"0039-6338",
+"1468-2699"
+],
+"publisher": "Routledge",
+"q": "Q1",
+"rank": 145
+},
+{
+"name": "Business and Politics",
+"issn": [
+"1369-5258",
+"1469-3569"
+],
+"publisher": "Cambridge University Press",
+"q": "Q1",
+"rank": 146
+},
+{
+"name": "International Feminist Journal of Politics",
+"issn": [
+"1468-4470",
+"1461-6742"
+],
+"publisher": "Routledge",
+"q": "Q1",
+"rank": 147
+},
+{
+"name": "Nationalities Papers",
+"issn": [
+"1465-3923",
+"0090-5992"
+],
+"publisher": "Cambridge University Press",
+"q": "Q1",
+"rank": 148
+},
+{
+"name": "Contemporary Italian Politics",
+"issn": [
+"2324-8823",
+"2324-8831"
+],
+"publisher": "Routledge",
+"q": "Q1",
+"rank": 149
+},
+{
+"name": "Journal of Global Security Studies",
+"issn": [
+"2057-3189",
+"2057-3170"
+],
+"publisher": "Oxford University Press",
+"q": "Q1",
+"rank": 150
+},
+{
+"name": "International Studies Perspectives",
+"issn": [
+"1528-3577",
+"1528-3585"
+],
+"publisher": "Oxford University Press",
+"q": "Q1",
+"rank": 151
+},
+{
+"name": "Middle East Critique",
+"issn": [
+"1943-6149",
+"1943-6157"
+],
+"publisher": "Routledge",
+"q": "Q1",
+"rank": 152
+},
+{
+"name": "Journal of Current Chinese Affairs",
+"issn": [
+"1868-4874",
+"1868-1026"
+],
+"publisher": "SAGE Publications Inc.",
+"q": "Q1",
+"rank": 153
+},
+{
+"name": "Journal of Contemporary European Studies",
+"issn": [
+"1478-2790",
+"1478-2804"
+],
+"publisher": "Routledge",
+"q": "Q1",
+"rank": 154
+},
+{
+"name": "Harvard International Law Journal",
+"issn": [
+"0017-8063"
+],
+"publisher": "Harvard University",
+"q": "Q1",
+"rank": 155
+},
+{
+"name": "Al-Risalah: Forum Kajian Hukum dan Sosial Kemasyarakatan",
+"issn": [
+"1412-436X",
+"2540-9522"
+],
+"publisher": "State Islamic University of Sulthan Thaha Saifuddin Jambi",
+"q": "Q1",
+"rank": 156
+},
+{
+"name": "Critical Review",
+"issn": [
+"0891-3811"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q1",
+"rank": 157
+},
+{
+"name": "Journal of Balkan and Near Eastern Studies",
+"issn": [
+"1944-8953",
+"1944-8961"
+],
+"publisher": "Routledge",
+"q": "Q1",
+"rank": 158
+},
+{
+"name": "Global Crime",
+"issn": [
+"1744-0572",
+"1744-0580"
+],
+"publisher": "Routledge",
+"q": "Q1",
+"rank": 159
+},
+{
+"name": "Rivista Italiana di Scienza Politica",
+"issn": [
+"2057-4908",
+"0048-8402"
+],
+"publisher": "Cambridge University Press",
+"q": "Q1",
+"rank": 160
+},
+{
+"name": "Thunderbird International Business Review",
+"issn": [
+"1096-4762",
+"1520-6874"
+],
+"publisher": "John Wiley and Sons Inc",
+"q": "Q1",
+"rank": 161
+},
+{
+"name": "International Journal of Public Sector Management",
+"issn": [
+"0951-3558"
+],
+"publisher": "Emerald Group Publishing Ltd.",
+"q": "Q1",
+"rank": 162
+},
+{
+"name": "Journal of Human Rights",
+"issn": [
+"1475-4843",
+"1475-4835"
+],
+"publisher": "Carfax Publishers",
+"q": "Q1",
+"rank": 163
+},
+{
+"name": "Journal of International Dispute Settlement",
+"issn": [
+"2040-3585",
+"2040-3593"
+],
+"publisher": "Oxford University Press",
+"q": "Q1",
+"rank": 164
+},
+{
+"name": "Middle East Policy",
+"issn": [
+"1475-4967",
+"1061-1924"
+],
+"publisher": "Wiley-Blackwell Publishing Ltd",
+"q": "Q1",
+"rank": 165
+},
+{
+"name": "Global Public Policy and Governance",
+"issn": [
+"2730-6305",
+"2730-6291"
+],
+"publisher": "Springer Nature",
+"q": "Q1",
+"rank": 166
+},
+{
+"name": "African Security",
+"issn": [
+"1939-2214",
+"1939-2206"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q1",
+"rank": 167
+},
+{
+"name": "Japan and the World Economy",
+"issn": [
+"0922-1425"
+],
+"publisher": "Elsevier B.V.",
+"q": "Q1",
+"rank": 168
+},
+{
+"name": "Journal of Pacifism and Nonviolence",
+"issn": [
+"2772-7882",
+"2772-7874"
+],
+"publisher": "Brill Academic Publishers",
+"q": "Q1",
+"rank": 169
+},
+{
+"name": "Regional and Federal Studies",
+"issn": [
+"1359-7566",
+"1743-9434"
+],
+"publisher": "Routledge",
+"q": "Q1",
+"rank": 170
+},
+{
+"name": "Studies in Comparative International Development",
+"issn": [
+"0039-3606",
+"1936-6167"
+],
+"publisher": "Springer New York",
+"q": "Q1",
+"rank": 171
+},
+{
+"name": "Revista de Derecho Politico",
+"issn": [
+"2174-5625",
+"0211-979X"
+],
+"publisher": "Universidad Nacional de Educacion a Distancia (UNED)",
+"q": "Q1",
+"rank": 172
+},
+{
+"name": "Critical Military Studies",
+"issn": [
+"2333-7486",
+"2333-7494"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q1",
+"rank": 173
+},
+{
+"name": "Journal of Political Institutions and Political Economy",
+"issn": [
+"2689-4815",
+"2689-4823"
+],
+"publisher": "Now Publishers Inc",
+"q": "Q1",
+"rank": 174
+},
+{
+"name": "Czech Journal of International Relations",
+"issn": [
+"2788-2985",
+"2788-2993"
+],
+"publisher": "Institute of International Relations Prague",
+"q": "Q1",
+"rank": 175
+},
+{
+"name": "New Left Review",
+"issn": [
+"0028-6060"
+],
+"publisher": "New Left Review Subscriptions",
+"q": "Q1",
+"rank": 176
+},
+{
+"name": "International Politics",
+"issn": [
+"1740-3898",
+"1384-5748"
+],
+"publisher": "Palgrave Macmillan Ltd.",
+"q": "Q1",
+"rank": 177
+},
+{
+"name": "Innovation and Development",
+"issn": [
+"2157-930X",
+"2157-9318"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q1",
+"rank": 178
+},
+{
+"name": "International Peacekeeping",
+"issn": [
+"1353-3312",
+"1743-906X"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q1",
+"rank": 179
+},
+{
+"name": "Bulletin of the Atomic Scientists",
+"issn": [
+"1938-3282",
+"0096-3402"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q2",
+"rank": 180
+},
+{
+"name": "Island Studies Journal",
+"issn": [
+"1715-2593"
+],
+"publisher": "",
+"q": "Q2",
+"rank": 181
+},
+{
+"name": "Review of Economics and Political Science",
+"issn": [
+"2631-3561",
+"2356-9980"
+],
+"publisher": "Emerald Publishing",
+"q": "Q2",
+"rank": 182
+},
+{
+"name": "Review of Political Economy",
+"issn": [
+"1465-3982",
+"0953-8259"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q2",
+"rank": 183
+},
+{
+"name": "Chinese Journal of International Law",
+"issn": [
+"1540-1650",
+"1746-9937"
+],
+"publisher": "Oxford University Press",
+"q": "Q2",
+"rank": 184
+},
+{
+"name": "Journal of Human Rights Practice",
+"issn": [
+"1757-9619",
+"1757-9627"
+],
+"publisher": "Oxford University Press",
+"q": "Q2",
+"rank": 185
+},
+{
+"name": "Frontiers in Political Science",
+"issn": [
+"2673-3145"
+],
+"publisher": "Frontiers Media SA",
+"q": "Q2",
+"rank": 186
+},
+{
+"name": "South African Journal of International Affairs",
+"issn": [
+"1022-0461",
+"1938-0275"
+],
+"publisher": "Routledge",
+"q": "Q2",
+"rank": 187
+},
+{
+"name": "Alternatives",
+"issn": [
+"2163-3150",
+"0304-3754"
+],
+"publisher": "SAGE Publications Inc.",
+"q": "Q2",
+"rank": 188
+},
+{
+"name": "Perspectives on Terrorism",
+"issn": [
+"2334-3745"
+],
+"publisher": "International Centre for Counter-Terrorism (ICCT)",
+"q": "Q2",
+"rank": 189
+},
+{
+"name": "Legality: Jurnal Ilmiah Hukum",
+"issn": [
+"0854-6509",
+"2549-4600"
+],
+"publisher": "University of Muhammadiyah Malang",
+"q": "Q2",
+"rank": 190
+},
+{
+"name": "Forest and Society",
+"issn": [
+"2549-4333",
+"2549-4724"
+],
+"publisher": "Hasanuddin University",
+"q": "Q2",
+"rank": 191
+},
+{
+"name": "Economic and Political Studies",
+"issn": [
+"2470-4024",
+"2095-4816"
+],
+"publisher": "Routledge",
+"q": "Q2",
+"rank": 192
+},
+{
+"name": "Irish Political Studies",
+"issn": [
+"0790-7184",
+"1743-9078"
+],
+"publisher": "Routledge",
+"q": "Q2",
+"rank": 193
+},
+{
+"name": "Journal of East Asian Studies",
+"issn": [
+"2234-6643",
+"1598-2408"
+],
+"publisher": "Cambridge University Press",
+"q": "Q2",
+"rank": 194
+},
+{
+"name": "Journal of North African Studies",
+"issn": [
+"1743-9345",
+"1362-9387"
+],
+"publisher": "Routledge",
+"q": "Q2",
+"rank": 195
+},
+{
+"name": "French Politics",
+"issn": [
+"1476-3427",
+"1476-3419"
+],
+"publisher": "Palgrave Macmillan Ltd.",
+"q": "Q2",
+"rank": 196
+},
+{
+"name": "Netherlands Quarterly of Human Rights",
+"issn": [
+"0169-3441"
+],
+"publisher": "Stichting Studie- en Informatiecentrum Mensenrechten",
+"q": "Q2",
+"rank": 197
+},
+{
+"name": "East Asia",
+"issn": [
+"1874-6284",
+"1096-6838"
+],
+"publisher": "Springer Netherlands",
+"q": "Q2",
+"rank": 198
+},
+{
+"name": "Peace and Conflict",
+"issn": [
+"1078-1919",
+"1532-7949"
+],
+"publisher": "American Psychological Association",
+"q": "Q2",
+"rank": 199
+},
+{
+"name": "Communication Research and Practice",
+"issn": [
+"2206-3374"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q2",
+"rank": 200
+},
+{
+"name": "Asian Security",
+"issn": [
+"1555-2764",
+"1479-9855"
+],
+"publisher": "Routledge",
+"q": "Q2",
+"rank": 201
+},
+{
+"name": "Ocean Development and International Law",
+"issn": [
+"0090-8320",
+"1521-0642"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q2",
+"rank": 202
+},
+{
+"name": "Asia and the Global Economy",
+"issn": [
+"2667-1115"
+],
+"publisher": "Elsevier B.V.",
+"q": "Q2",
+"rank": 203
+},
+{
+"name": "Jurnal Media Hukum",
+"issn": [
+"2503-1023",
+"0854-8919"
+],
+"publisher": "Faculty of Law, Universitas Muhammadiyah Yogyakarta",
+"q": "Q2",
+"rank": 204
+},
+{
+"name": "Insight on Africa",
+"issn": [
+"0976-3465",
+"0975-0878"
+],
+"publisher": "SAGE Publications Inc.",
+"q": "Q2",
+"rank": 205
+},
+{
+"name": "Central European Management Journal",
+"issn": [
+"2658-0845",
+"2658-2430"
+],
+"publisher": "Emerald Publishing",
+"q": "Q2",
+"rank": 206
+},
+{
+"name": "Journal of Race Ethnicity and the City",
+"issn": [
+"2688-4674",
+"2688-4682"
+],
+"publisher": "Routledge",
+"q": "Q2",
+"rank": 207
+},
+{
+"name": "Asian Review of Political Economy",
+"issn": [
+"2731-5835"
+],
+"publisher": "Springer Nature",
+"q": "Q2",
+"rank": 208
+},
+{
+"name": "Studies in Indian Politics",
+"issn": [
+"2321-0230",
+"2321-7472"
+],
+"publisher": "SAGE Publications Inc.",
+"q": "Q2",
+"rank": 209
+},
+{
+"name": "Quaderni dell'Osservatorio Elettorale",
+"issn": [
+"2724-4679",
+"0392-6753"
+],
+"publisher": "Firenze University Press",
+"q": "Q2",
+"rank": 210
+},
+{
+"name": "Pacific Focus",
+"issn": [
+"1225-4657",
+"1976-5118"
+],
+"publisher": "Wiley-Blackwell",
+"q": "Q2",
+"rank": 211
+},
+{
+"name": "Journal of World Trade",
+"issn": [
+"2210-2795",
+"1011-6702"
+],
+"publisher": "Kluwer Law International",
+"q": "Q2",
+"rank": 212
+},
+{
+"name": "New Perspectives",
+"issn": [
+"2336-8268",
+"2336-825X"
+],
+"publisher": "Institute of International Relations",
+"q": "Q2",
+"rank": 213
+},
+{
+"name": "Journal of Human Rights, Culture and Legal System",
+"issn": [
+"2807-2812",
+"2807-2979"
+],
+"publisher": "Yayasan Pendidikan Contrarius Indonesia",
+"q": "Q2",
+"rank": 214
+},
+{
+"name": "Dynamics of Asymmetric Conflict: Pathways toward Terrorism and Genocide",
+"issn": [
+"1746-7594",
+"1746-7586"
+],
+"publisher": "Routledge",
+"q": "Q2",
+"rank": 215
+},
+{
+"name": "Intelligence and National Security",
+"issn": [
+"1743-9019",
+"0268-4527"
+],
+"publisher": "Routledge",
+"q": "Q2",
+"rank": 216
+},
+{
+"name": "Nationalism and Ethnic Politics",
+"issn": [
+"1557-2986",
+"1353-7113"
+],
+"publisher": "Routledge",
+"q": "Q2",
+"rank": 217
+},
+{
+"name": "Politics and Policy",
+"issn": [
+"1747-1346",
+"1555-5623"
+],
+"publisher": "John Wiley and Sons Inc",
+"q": "Q2",
+"rank": 218
+},
+{
+"name": "Contemporary Political Theory",
+"issn": [
+"1470-8914",
+"1476-9336"
+],
+"publisher": "Palgrave Macmillan Ltd.",
+"q": "Q2",
+"rank": 219
+},
+{
+"name": "Journal of Public Affairs",
+"issn": [
+"1479-1854",
+"1472-3891"
+],
+"publisher": "Wiley-Blackwell",
+"q": "Q2",
+"rank": 220
+},
+{
+"name": "British Politics",
+"issn": [
+"1746-918X",
+"1746-9198"
+],
+"publisher": "Palgrave Macmillan Ltd.",
+"q": "Q2",
+"rank": 221
+},
+{
+"name": "Health and Human Rights",
+"issn": [
+"1079-0969",
+"2150-4113"
+],
+"publisher": "Harvard School of Public Health",
+"q": "Q2",
+"rank": 222
+},
+{
+"name": "Journal of Policing, Intelligence and Counter Terrorism",
+"issn": [
+"1833-5330",
+"2159-5364"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q2",
+"rank": 223
+},
+{
+"name": "Southeast European and Black Sea Studies",
+"issn": [
+"1743-9639",
+"1468-3857"
+],
+"publisher": "Routledge",
+"q": "Q2",
+"rank": 224
+},
+{
+"name": "State and Local Government Review",
+"issn": [
+"1943-3409",
+"0160-323X"
+],
+"publisher": "SAGE Publications Inc.",
+"q": "Q2",
+"rank": 225
+},
+{
+"name": "Civil Wars",
+"issn": [
+"1369-8249",
+"1743-968X"
+],
+"publisher": "Routledge",
+"q": "Q2",
+"rank": 226
+},
+{
+"name": "Japanese Journal of Political Science",
+"issn": [
+"1468-1099",
+"1474-0060"
+],
+"publisher": "Cambridge University Press",
+"q": "Q2",
+"rank": 227
+},
+{
+"name": "International Negotiation",
+"issn": [
+"1382-340X",
+"1571-8069"
+],
+"publisher": "Brill Academic Publishers",
+"q": "Q2",
+"rank": 228
+},
+{
+"name": "Africa Spectrum",
+"issn": [
+"1868-6869",
+"0002-0397"
+],
+"publisher": "SAGE Publications Inc.",
+"q": "Q2",
+"rank": 229
+},
+{
+"name": "Journal of Peace Education",
+"issn": [
+"1740-0201",
+"1740-021X"
+],
+"publisher": "Routledge",
+"q": "Q2",
+"rank": 230
+},
+{
+"name": "International Journal of Intelligence and CounterIntelligence",
+"issn": [
+"1521-0561",
+"0885-0607"
+],
+"publisher": "Routledge",
+"q": "Q2",
+"rank": 231
+},
+{
+"name": "International Journal of Development Issues",
+"issn": [
+"1446-8956",
+"1758-8553"
+],
+"publisher": "Emerald Group Publishing Ltd.",
+"q": "Q2",
+"rank": 232
+},
+{
+"name": "Central European Journal of International and Security Studies",
+"issn": [
+"1802-548X",
+"1805-482X"
+],
+"publisher": "Metropolitni Univerzita Praha",
+"q": "Q2",
+"rank": 233
+},
+{
+"name": "Critical Studies on Security",
+"issn": [
+"2162-4909",
+"2162-4887"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q2",
+"rank": 234
+},
+{
+"name": "Journal of the Asia Pacific Economy",
+"issn": [
+"1354-7860",
+"1469-9648"
+],
+"publisher": "Routledge",
+"q": "Q2",
+"rank": 235
+},
+{
+"name": "Defence Studies",
+"issn": [
+"1470-2436",
+"1743-9698"
+],
+"publisher": "Routledge",
+"q": "Q2",
+"rank": 236
+},
+{
+"name": "Revista de Estudios Politicos",
+"issn": [
+"0048-7694",
+"1989-0613"
+],
+"publisher": "Centro Estudios Politicos Constitucionales",
+"q": "Q2",
+"rank": 237
+},
+{
+"name": "Ethics and International Affairs",
+"issn": [
+"1747-7093",
+"0892-6794"
+],
+"publisher": "Cambridge University Press",
+"q": "Q2",
+"rank": 238
+},
+{
+"name": "Global Responsibility to Protect",
+"issn": [
+"1875-984X",
+"1875-9858"
+],
+"publisher": "Brill Academic Publishers",
+"q": "Q2",
+"rank": 239
+},
+{
+"name": "RUDN Journal of Russian History",
+"issn": [
+"2312-8674",
+"2312-8690"
+],
+"publisher": "RUDN University",
+"q": "Q2",
+"rank": 240
+},
+{
+"name": "All Azimuth",
+"issn": [
+"2146-7757"
+],
+"publisher": "Center for Foreign Policy and Peace Research, Ihsan Dogramaci Peace Foundation",
+"q": "Q2",
+"rank": 241
+},
+{
+"name": "Peace Economics, Peace Science and Public Policy",
+"issn": [
+"1554-8597",
+"1079-2457"
+],
+"publisher": "Walter de Gruyter GmbH",
+"q": "Q2",
+"rank": 242
+},
+{
+"name": "Hasanuddin Law Review",
+"issn": [
+"2442-9880",
+"2442-9899"
+],
+"publisher": "Faculty of Law, Universitas Hasanuddin",
+"q": "Q2",
+"rank": 243
+},
+{
+"name": "Refuge",
+"issn": [
+"1920-7336",
+"0229-5113"
+],
+"publisher": "York University Libraries",
+"q": "Q2",
+"rank": 244
+},
+{
+"name": "International Journal of Political Economy",
+"issn": [
+"1558-0970",
+"0891-1916"
+],
+"publisher": "Routledge",
+"q": "Q2",
+"rank": 245
+},
+{
+"name": "International Journal of Politics, Culture and Society",
+"issn": [
+"1573-3416",
+"0891-4486"
+],
+"publisher": "Human Sciences Press",
+"q": "Q2",
+"rank": 246
+},
+{
+"name": "Conflict, Security and Development",
+"issn": [
+"1467-8802",
+"1478-1174"
+],
+"publisher": "Routledge",
+"q": "Q2",
+"rank": 247
+},
+{
+"name": "Contemporary South Asia",
+"issn": [
+"0958-4935",
+"1469-364X"
+],
+"publisher": "Routledge",
+"q": "Q2",
+"rank": 248
+},
+{
+"name": "Defense and Security Analysis",
+"issn": [
+"1475-1798",
+"1475-1801"
+],
+"publisher": "Routledge",
+"q": "Q2",
+"rank": 249
+},
+{
+"name": "China Perspectives",
+"issn": [
+"1996-4617",
+"2070-3449"
+],
+"publisher": "French Centre for Research on Contemporary China",
+"q": "Q2",
+"rank": 250
+},
+{
+"name": "Peacebuilding",
+"issn": [
+"2164-7267",
+"2164-7259"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q2",
+"rank": 251
+},
+{
+"name": "Journal of Imperial and Commonwealth History",
+"issn": [
+"1743-9329",
+"0308-6534"
+],
+"publisher": "Routledge",
+"q": "Q2",
+"rank": 252
+},
+{
+"name": "Journal of the Indian Ocean Region",
+"issn": [
+"1948-108X",
+"1948-0881"
+],
+"publisher": "Taylor and Francis Inc.",
+"q": "Q2",
+"rank": 253
+},
+{
+"name": "International Organisations Research Journal",
+"issn": [
+"1996-7845",
+"2542-2081"
+],
+"publisher": "National Research University Higher School of Economics (HSE University)",
+"q": "Q2",
+"rank": 254
+},
+{
+"name": "Millennial Asia",
+"issn": [
+"2321-7081",
+"0976-3996"
+],
+"publisher": "SAGE Publications Inc.",
+"q": "Q2",
+"rank": 255
+},
+{
+"name": "Journal of Asian Security and International Affairs",
+"issn": [
+"2349-0039",
+"2347-7970"
+],
+"publisher": "SAGE Publications Inc.",
+"q": "Q2",
+"rank": 256
+},
+{
+"name": "Asia Policy",
+"issn": [
+"1559-2960",
+"1559-0968"
+],
+"publisher": "National Bureau of Asian Research",
+"q": "Q2",
+"rank": 257
+},
+{
+"name": "Asian Journal of Comparative Politics",
+"issn": [
+"2057-8911",
+"2057-892X"
+],
+"publisher": "SAGE Publications Ltd",
+"q": "Q2",
+"rank": 258
+},
+{
+"name": "Comparative Studies of South Asia, Africa and the Middle East",
+"issn": [
+"1548-226X",
+"1089-201X"
+],
+"publisher": "Duke University Press",
+"q": "Q2",
+"rank": 259
+},
+{
+"name": "Uluslararasi Iliskiler",
+"issn": [
+"1304-7310"
+],
+"publisher": "International Relations Council of Turkey",
+"q": "Q2",
+"rank": 260
+},
+{
+"name": "Asian Affairs",
+"issn": [
+"0306-8374",
+"1477-1500"
+],
+"publisher": "Routledge",
+"q": "Q2",
+"rank": 261
+},
+{
+"name": "Chinese Public Administration Review",
+"issn": [
+"1539-6754",
+"2573-1483"
+],
+"publisher": "SAGE Publications Ltd",
+"q": "Q2",
+"rank": 262
+},
+{
+"name": "International Community Law Review",
+"issn": [
+"1871-9732",
+"1871-9740"
+],
+"publisher": "Martinus Nijhoff Publishers",
+"q": "Q2",
+"rank": 263
+},
+{
+"name": "Qudus International Journal of Islamic Studies",
+"issn": [
+"2476-9304",
+"2355-1895"
+],
+"publisher": "STAIN Kudus",
+"q": "Q2",
+"rank": 264
+},
+{
+"name": "Nonproliferation Review",
+"issn": [
+"1073-6700",
+"1746-1766"
+],
+"publisher": "Routledge",
+"q": "Q2",
+"rank": 265
+},
+{
+"name": "Revista Cientifica General Jose Maria Cordova",
+"issn": [
+"1900-6586",
+"2500-7645"
+],
+"publisher": "Escuela Militar de Cadetes",
+"q": "Q2",
+"rank": 266
+},
+{
+"name": "Journal of Modern Italian Studies",
+"issn": [
+"1469-9583",
+"1354-571X"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q2",
+"rank": 267
+},
+{
+"name": "Journal of World-Systems Research",
+"issn": [
+"1076-156X"
+],
+"publisher": "University Library System, University of Pittsburgh",
+"q": "Q2",
+"rank": 268
+},
+{
+"name": "Journal of Eastern African Studies",
+"issn": [
+"1753-1055",
+"1753-1063"
+],
+"publisher": "Routledge",
+"q": "Q2",
+"rank": 269
+},
+{
+"name": "Journal of International Studies",
+"issn": [
+"2071-8330",
+"2306-3483"
+],
+"publisher": "Centre of Sociological Research",
+"q": "Q2",
+"rank": 270
+},
+{
+"name": "India Review",
+"issn": [
+"1473-6489",
+"1557-3036"
+],
+"publisher": "Routledge",
+"q": "Q2",
+"rank": 271
+},
+{
+"name": "Anti-Trafficking Review",
+"issn": [
+"2286-7511",
+"2287-0113"
+],
+"publisher": "Global Alliance Against Traffic in Women",
+"q": "Q2",
+"rank": 272
+},
+{
+"name": "China International Strategy Review",
+"issn": [
+"2524-5635",
+"2524-5627"
+],
+"publisher": "Springer",
+"q": "Q2",
+"rank": 273
+},
+{
+"name": "Latin American Research Review",
+"issn": [
+"0023-8791",
+"1542-4278"
+],
+"publisher": "Cambridge University Press",
+"q": "Q2",
+"rank": 274
+},
+{
+"name": "Studies in Political Economy",
+"issn": [
+"0707-8552",
+"1918-7033"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q2",
+"rank": 275
+},
+{
+"name": "Global Discourse",
+"issn": [
+"2326-9995",
+"2043-7897"
+],
+"publisher": "Bristol University Press",
+"q": "Q2",
+"rank": 276
+},
+{
+"name": "Space and Polity",
+"issn": [
+"1470-1235",
+"1356-2576"
+],
+"publisher": "Routledge",
+"q": "Q2",
+"rank": 277
+},
+{
+"name": "Asian Economic Papers",
+"issn": [
+"1536-0083",
+"1535-3516"
+],
+"publisher": "MIT Press",
+"q": "Q2",
+"rank": 278
+},
+{
+"name": "Democracy and Security",
+"issn": [
+"1555-5860",
+"1741-9166"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q2",
+"rank": 279
+},
+{
+"name": "Historical Materialism",
+"issn": [
+"1465-4466",
+"1569-206X"
+],
+"publisher": "Brill Academic Publishers",
+"q": "Q2",
+"rank": 280
+},
+{
+"name": "ERA Forum",
+"issn": [
+"1612-3093",
+"1863-9038"
+],
+"publisher": "Springer Verlag",
+"q": "Q2",
+"rank": 281
+},
+{
+"name": "Central Asian Affairs",
+"issn": [
+"2214-2290",
+"2214-2282"
+],
+"publisher": "Brill Academic Publishers",
+"q": "Q2",
+"rank": 282
+},
+{
+"name": "Journal of International Studies (Malaysia)",
+"issn": [
+"2289-666X",
+"1823-691X"
+],
+"publisher": "Universiti Utara Malaysia Press",
+"q": "Q2",
+"rank": 283
+},
+{
+"name": "Journal for Peace and Nuclear Disarmament",
+"issn": [
+"2575-1654"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q2",
+"rank": 284
+},
+{
+"name": "Journal of Comparative Politics",
+"issn": [
+"1338-1385"
+],
+"publisher": "University of Ljubljana",
+"q": "Q2",
+"rank": 285
+},
+{
+"name": "Politologicky Casopis",
+"issn": [
+"1211-3247",
+"1805-9503"
+],
+"publisher": "Masaryk University",
+"q": "Q2",
+"rank": 286
+},
+{
+"name": "Journal of Contemporary African Studies",
+"issn": [
+"1469-9397",
+"0258-9001"
+],
+"publisher": "Routledge",
+"q": "Q2",
+"rank": 287
+},
+{
+"name": "Journal of Regional Security",
+"issn": [
+"2217-995X",
+"2406-0364"
+],
+"publisher": "Belgrade Centre for Security Policy",
+"q": "Q2",
+"rank": 288
+},
+{
+"name": "African Security Review",
+"issn": [
+"2154-0128",
+"1024-6029"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q2",
+"rank": 289
+},
+{
+"name": "Journal of Contemporary European Research",
+"issn": [
+"1815-347X"
+],
+"publisher": "University Association for Contemporary European Studies",
+"q": "Q2",
+"rank": 290
+},
+{
+"name": "European Journal of Crime, Criminal Law and Criminal Justice",
+"issn": [
+"1571-8174",
+"0928-9569"
+],
+"publisher": "Martinus Nijhoff Publishers",
+"q": "Q2",
+"rank": 291
+},
+{
+"name": "Canadian Foreign Policy Journal",
+"issn": [
+"2157-0817",
+"1192-6422"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q2",
+"rank": 292
+},
+{
+"name": "Journal of Labor and Society",
+"issn": [
+"2471-4607"
+],
+"publisher": "Brill Academic Publishers",
+"q": "Q2",
+"rank": 293
+},
+{
+"name": "Lex Scientia Law Review",
+"issn": [
+"2598-9685",
+"2598-9677"
+],
+"publisher": "Universitas Negeri Semarang",
+"q": "Q2",
+"rank": 294
+},
+{
+"name": "Jurnal IUS Kajian Hukum dan Keadilan",
+"issn": [
+"2303-3827",
+"2477-815X"
+],
+"publisher": "Mataram University Faculty of Law",
+"q": "Q2",
+"rank": 295
+},
+{
+"name": "Yustisia",
+"issn": [
+"0852-0941",
+"2549-0907"
+],
+"publisher": "Sebelas Maret University Faculty of Law",
+"q": "Q2",
+"rank": 296
+},
+{
+"name": "Journal of International Peacekeeping",
+"issn": [
+"1875-4104",
+"1875-4112"
+],
+"publisher": "Brill Academic Publishers",
+"q": "Q2",
+"rank": 297
+},
+{
+"name": "Global Governance",
+"issn": [
+"1075-2846",
+"1942-6720"
+],
+"publisher": "Brill Academic Publishers",
+"q": "Q2",
+"rank": 298
+},
+{
+"name": "Insight Turkey",
+"issn": [
+"2564-7717",
+"1302-177X"
+],
+"publisher": "SETA Foundation",
+"q": "Q2",
+"rank": 299
+},
+{
+"name": "World Regional Studies",
+"issn": [
+"1004-9479"
+],
+"publisher": "",
+"q": "Q2",
+"rank": 300
+},
+{
+"name": "International Review of Public Policy",
+"issn": [
+"2679-3873",
+"2706-6274"
+],
+"publisher": "International Public Policy Association",
+"q": "Q2",
+"rank": 301
+},
+{
+"name": "Journal of Peacebuilding and Development",
+"issn": [
+"2165-7440",
+"1542-3166"
+],
+"publisher": "SAGE Publications Inc.",
+"q": "Q2",
+"rank": 302
+},
+{
+"name": "RUSI Journal",
+"issn": [
+"1744-0378",
+"0307-1847"
+],
+"publisher": "Routledge",
+"q": "Q2",
+"rank": 303
+},
+{
+"name": "Asian Perspective",
+"issn": [
+"0258-9184"
+],
+"publisher": "Johns Hopkins University Press",
+"q": "Q2",
+"rank": 304
+},
+{
+"name": "Bialostockie Studia Prawnicze",
+"issn": [
+"1689-7404",
+"2719-9452"
+],
+"publisher": "Sciendo",
+"q": "Q2",
+"rank": 305
+},
+{
+"name": "Journal of Southeast Asian Economies",
+"issn": [
+"2339-5095",
+"2339-5206"
+],
+"publisher": "ISEAS - Yusof Ishak Institute",
+"q": "Q2",
+"rank": 306
+},
+{
+"name": "Latin American Policy",
+"issn": [
+"2041-7373",
+"2041-7365"
+],
+"publisher": "John Wiley and Sons Ltd",
+"q": "Q2",
+"rank": 307
+},
+{
+"name": "Populism",
+"issn": [
+"2588-8072",
+"2588-8064"
+],
+"publisher": "Brill Academic Publishers",
+"q": "Q2",
+"rank": 308
+},
+{
+"name": "Society Register",
+"issn": [
+"2544-5502"
+],
+"publisher": "Uniwersytet im. Adama Mickiewicza w Poznaniu",
+"q": "Q2",
+"rank": 309
+},
+{
+"name": "Journal of the History of International Law",
+"issn": [
+"1388-199X",
+"1571-8050"
+],
+"publisher": "Martinus Nijhoff Publishers",
+"q": "Q2",
+"rank": 310
+},
+{
+"name": "Maastricht Journal of European and Comparative Law",
+"issn": [
+"1023-263X",
+"2399-5548"
+],
+"publisher": "SAGE Publications Ltd",
+"q": "Q2",
+"rank": 311
+},
+{
+"name": "TalTech Journal of European Studies",
+"issn": [
+"2674-4619",
+"2674-4600"
+],
+"publisher": "Sciendo",
+"q": "Q2",
+"rank": 312
+},
+{
+"name": "Journal of Slavic Military Studies",
+"issn": [
+"1351-8046",
+"1556-3006"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q2",
+"rank": 313
+},
+{
+"name": "Round Table",
+"issn": [
+"0035-8533",
+"1474-029X"
+],
+"publisher": "Routledge",
+"q": "Q2",
+"rank": 314
+},
+{
+"name": "Australian Journal of Maritime and Ocean Affairs",
+"issn": [
+"2333-6498",
+"1836-6503"
+],
+"publisher": "Routledge",
+"q": "Q2",
+"rank": 315
+},
+{
+"name": "Hague Journal of Diplomacy",
+"issn": [
+"1871-191X",
+"1871-1901"
+],
+"publisher": "Brill Nijhoff",
+"q": "Q2",
+"rank": 316
+},
+{
+"name": "Nordic Journal of Human Rights",
+"issn": [
+"1891-814X",
+"1891-8131"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q2",
+"rank": 317
+},
+{
+"name": "Asian Journal of Business Research",
+"issn": [
+"2463-4522",
+"1178-8933"
+],
+"publisher": "Asia Business Research Corporation",
+"q": "Q2",
+"rank": 318
+},
+{
+"name": "South East Asia Research",
+"issn": [
+"0967-828X"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q2",
+"rank": 319
+},
+{
+"name": "World Food Policy",
+"issn": [
+"2372-8639"
+],
+"publisher": "John Wiley and Sons Inc",
+"q": "Q2",
+"rank": 320
+},
+{
+"name": "Culture, Practice and Europeanization",
+"issn": [
+"2566-7742"
+],
+"publisher": "Nomos Verlagsgesellschaft mbH und Co KG",
+"q": "Q2",
+"rank": 321
+},
+{
+"name": "Journal of Historical Political Economy",
+"issn": [
+"2693-9290",
+"2693-9304"
+],
+"publisher": "Now Publishers Inc",
+"q": "Q2",
+"rank": 322
+},
+{
+"name": "Congress and the Presidency",
+"issn": [
+"0734-3469",
+"1944-1053"
+],
+"publisher": "Routledge",
+"q": "Q2",
+"rank": 323
+},
+{
+"name": "Journal of Transportation Security",
+"issn": [
+"1938-7741",
+"1938-775X"
+],
+"publisher": "Springer New York",
+"q": "Q2",
+"rank": 324
+},
+{
+"name": "Security and Human Rights",
+"issn": [
+"1874-7337",
+"1875-0230"
+],
+"publisher": "",
+"q": "Q2",
+"rank": 325
+},
+{
+"name": "International Journal of Children's Rights",
+"issn": [
+"1571-8182",
+"0927-5568"
+],
+"publisher": "Martinus Nijhoff Publishers",
+"q": "Q2",
+"rank": 326
+},
+{
+"name": "Journal of Holocaust Research",
+"issn": [
+"2578-5656"
+],
+"publisher": "Taylor and Francis Inc.",
+"q": "Q2",
+"rank": 327
+},
+{
+"name": "Malaysian Journal of Syariah and Law",
+"issn": [
+"1985-7454",
+"2590-4396"
+],
+"publisher": "Faculty of Syariah and Law, Islamic Science University of Malaysia (USIM)",
+"q": "Q2",
+"rank": 328
+},
+{
+"name": "Contemporary British History",
+"issn": [
+"1361-9462",
+"1743-7997"
+],
+"publisher": "Routledge",
+"q": "Q2",
+"rank": 329
+},
+{
+"name": "Contemporary Review of the Middle East",
+"issn": [
+"2349-0055",
+"2347-7989"
+],
+"publisher": "SAGE Publications Ltd",
+"q": "Q2",
+"rank": 330
+},
+{
+"name": "Asia and the Pacific Policy Studies",
+"issn": [
+"2050-2680"
+],
+"publisher": "John Wiley and Sons Ltd",
+"q": "Q2",
+"rank": 331
+},
+{
+"name": "Brazilian Journal of Political Economy",
+"issn": [
+"1809-4538",
+"0101-3157"
+],
+"publisher": "Universidade de Sao Paulo. Museu de Zoologia",
+"q": "Q2",
+"rank": 332
+},
+{
+"name": "Diplomatica",
+"issn": [
+"2589-1774",
+"2589-1766"
+],
+"publisher": "Brill Academic Publishers",
+"q": "Q2",
+"rank": 333
+},
+{
+"name": "International Area Studies Review",
+"issn": [
+"2049-1123",
+"2233-8659"
+],
+"publisher": "",
+"q": "Q2",
+"rank": 334
+},
+{
+"name": "Review of Politics",
+"issn": [
+"1748-6858",
+"0034-6705"
+],
+"publisher": "Cambridge University Press",
+"q": "Q2",
+"rank": 335
+},
+{
+"name": "Columbia Journal of Transnational Law",
+"issn": [
+"0010-1931"
+],
+"publisher": "Columbia Law Review Association",
+"q": "Q2",
+"rank": 336
+},
+{
+"name": "Estudios Fronterizos",
+"issn": [
+"2395-9134"
+],
+"publisher": "Universidad Autonoma de Baja California",
+"q": "Q2",
+"rank": 337
+},
+{
+"name": "International Journal of Economic Policy Studies",
+"issn": [
+"2524-4892",
+"1881-4387"
+],
+"publisher": "Springer Japan",
+"q": "Q2",
+"rank": 338
+},
+{
+"name": "World Economy and International Relations",
+"issn": [
+"0131-2227"
+],
+"publisher": "",
+"q": "Q2",
+"rank": 339
+},
+{
+"name": "Sexuality, Gender and Policy",
+"issn": [
+"2639-5355"
+],
+"publisher": "John Wiley and Sons Inc",
+"q": "Q2",
+"rank": 340
+},
+{
+"name": "Transformations in Business and Economics",
+"issn": [
+"1648-4460"
+],
+"publisher": "Vilnius University Press",
+"q": "Q2",
+"rank": 341
+},
+{
+"name": "Ethics and Global Politics",
+"issn": [
+"1654-6369",
+"1654-4951"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q2",
+"rank": 342
+},
+{
+"name": "Justicia (Barranquilla)",
+"issn": [
+"2590-4566",
+"0124-7441"
+],
+"publisher": "Simon Bolivar University (Barranquilla)",
+"q": "Q2",
+"rank": 343
+},
+{
+"name": "Parameters",
+"issn": [
+"0031-1723",
+"2158-2106"
+],
+"publisher": "United States Army War College",
+"q": "Q2",
+"rank": 344
+},
+{
+"name": "Russia in Global Affairs",
+"issn": [
+"1810-6374",
+"2618-9844"
+],
+"publisher": "Foreign Policy Research Foundation",
+"q": "Q2",
+"rank": 345
+},
+{
+"name": "Journal for International Business and Entrepreneurship Development",
+"issn": [
+"1747-6763",
+"1549-9324"
+],
+"publisher": "Inderscience Enterprises Ltd",
+"q": "Q2",
+"rank": 346
+},
+{
+"name": "International Journal of Law, Crime and Justice",
+"issn": [
+"1756-0616"
+],
+"publisher": "Academic Press",
+"q": "Q2",
+"rank": 347
+},
+{
+"name": "Contemporary Chinese Political Economy and Strategic Relations",
+"issn": [
+"2410-9681"
+],
+"publisher": "Institute of China and Asia-Pacific Studies - National Sun Yat-sen University",
+"q": "Q2",
+"rank": 348
+},
+{
+"name": "Demokratizatsiya",
+"issn": [
+"1074-6846"
+],
+"publisher": "Institute for European Russian and Eurasian Studies, The George Washington University",
+"q": "Q2",
+"rank": 349
+},
+{
+"name": "Asian Journal of Political Science",
+"issn": [
+"0218-5377",
+"1750-7812"
+],
+"publisher": "Routledge",
+"q": "Q2",
+"rank": 350
+},
+{
+"name": "Indo-Iranian Journal",
+"issn": [
+"1572-8536",
+"0019-7246"
+],
+"publisher": "Brill Academic Publishers",
+"q": "Q2",
+"rank": 351
+},
+{
+"name": "Occasional Papers on Religion in Eastern Europe",
+"issn": [
+"2693-2229"
+],
+"publisher": "George Fox University Murdock Learning Resource Center",
+"q": "Q2",
+"rank": 352
+},
+{
+"name": "Eminak",
+"issn": [
+"2708-0226",
+"1998-4634"
+],
+"publisher": "Scientific Research Centre \"Lukomorie\"",
+"q": "Q2",
+"rank": 353
+},
+{
+"name": "Relacoes Internacionais no Mundo Atual",
+"issn": [
+"2316-2880"
+],
+"publisher": "Centro Universitario Curitiba - UNICURITIBA",
+"q": "Q2",
+"rank": 354
+},
+{
+"name": "Astropolitics",
+"issn": [
+"1477-7622",
+"1557-2943"
+],
+"publisher": "Routledge",
+"q": "Q2",
+"rank": 355
+},
+{
+"name": "Conflict and Society",
+"issn": [
+"2164-4543",
+"2164-4551"
+],
+"publisher": "Berghahn Journals",
+"q": "Q2",
+"rank": 356
+},
+{
+"name": "International Critical Thought",
+"issn": [
+"2159-8312",
+"2159-8282"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q3",
+"rank": 357
+},
+{
+"name": "Journal of Australian Studies",
+"issn": [
+"0314-769X",
+"1444-3058"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q3",
+"rank": 358
+},
+{
+"name": "Mazahib Jurnal Pemikiran Hukum Islam",
+"issn": [
+"1829-9067",
+"2460-6588"
+],
+"publisher": "Faculty of Sharia, Sultan Aji Muhammad Idris State Islamic University",
+"q": "Q3",
+"rank": 359
+},
+{
+"name": "Lex Portus",
+"issn": [
+"2617-541X",
+"2524-101X"
+],
+"publisher": "National University Odessa Law Academy",
+"q": "Q3",
+"rank": 360
+},
+{
+"name": "Thesis Eleven",
+"issn": [
+"1461-7455",
+"0725-5136"
+],
+"publisher": "SAGE Publications Ltd",
+"q": "Q3",
+"rank": 361
+},
+{
+"name": "International Criminal Law Review",
+"issn": [
+"1571-8123",
+"1567-536X"
+],
+"publisher": "Brill Nijhoff",
+"q": "Q3",
+"rank": 362
+},
+{
+"name": "Stability",
+"issn": [
+"2165-2627"
+],
+"publisher": "Department of Peace Studies and International Development, University of Bradford",
+"q": "Q3",
+"rank": 363
+},
+{
+"name": "Anuario Espanol de derecho Internacional",
+"issn": [
+"2173-3775",
+"2254-660X"
+],
+"publisher": "Servicio de Publicaciones de la Universidad de Navarra",
+"q": "Q3",
+"rank": 364
+},
+{
+"name": "China Report",
+"issn": [
+"0009-4455",
+"0973-063X"
+],
+"publisher": "Sage Publications India Pvt. Ltd",
+"q": "Q3",
+"rank": 365
+},
+{
+"name": "Global Security - Health, Science and Policy",
+"issn": [
+"2377-9497"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q3",
+"rank": 366
+},
+{
+"name": "Global Economic Review",
+"issn": [
+"1744-3873",
+"1226-508X"
+],
+"publisher": "Routledge",
+"q": "Q3",
+"rank": 367
+},
+{
+"name": "International Journal of Diplomacy and Economy",
+"issn": [
+"2049-0895",
+"2049-0887"
+],
+"publisher": "Inderscience",
+"q": "Q3",
+"rank": 368
+},
+{
+"name": "Islam and Christian-Muslim Relations",
+"issn": [
+"1469-9311",
+"0959-6410"
+],
+"publisher": "Routledge",
+"q": "Q3",
+"rank": 369
+},
+{
+"name": "Journal of International Trade Law and Policy",
+"issn": [
+"1477-0024"
+],
+"publisher": "Emerald Group Publishing Ltd.",
+"q": "Q3",
+"rank": 370
+},
+{
+"name": "Revista Juridica Portucalense",
+"issn": [
+"2183-5705",
+"2183-5799"
+],
+"publisher": "Universidade Portucalense",
+"q": "Q3",
+"rank": 371
+},
+{
+"name": "Domes : Digest of Middle East Studies",
+"issn": [
+"1060-4367",
+"1949-3606"
+],
+"publisher": "John Wiley and Sons Inc",
+"q": "Q3",
+"rank": 372
+},
+{
+"name": "International Political Science Abstracts",
+"issn": [
+"0020-8345",
+"1751-9292"
+],
+"publisher": "SAGE Publications Inc.",
+"q": "Q3",
+"rank": 373
+},
+{
+"name": "Korean Journal of Defense Analysis",
+"issn": [
+"1941-4641",
+"1016-3271"
+],
+"publisher": "Korea Institute for Defense Analyses",
+"q": "Q3",
+"rank": 374
+},
+{
+"name": "Juridical Tribune",
+"issn": [
+"2247-7195",
+"2248-0382"
+],
+"publisher": "Bucharest University of Economic Studies",
+"q": "Q3",
+"rank": 375
+},
+{
+"name": "Israel Affairs",
+"issn": [
+"1743-9086",
+"1353-7121"
+],
+"publisher": "Routledge",
+"q": "Q3",
+"rank": 376
+},
+{
+"name": "Itinerario",
+"issn": [
+"2041-2827",
+"0165-1153"
+],
+"publisher": "Cambridge University Press",
+"q": "Q3",
+"rank": 377
+},
+{
+"name": "Asian Politics and Policy",
+"issn": [
+"1943-0787",
+"1943-0779"
+],
+"publisher": "Wiley-Blackwell",
+"q": "Q3",
+"rank": 378
+},
+{
+"name": "Polis. Political Studies",
+"issn": [
+"1026-9487",
+"1684-0070"
+],
+"publisher": "Editorial Board Polis (Political Studies)",
+"q": "Q3",
+"rank": 379
+},
+{
+"name": "Comparative Strategy",
+"issn": [
+"0149-5933",
+"1521-0448"
+],
+"publisher": "Routledge",
+"q": "Q3",
+"rank": 380
+},
+{
+"name": "Journal of the Middle East and Africa",
+"issn": [
+"2152-0844",
+"2152-0852"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q3",
+"rank": 381
+},
+{
+"name": "Geopolitics Quarterly",
+"issn": [
+"1735-4331",
+"2538-3698"
+],
+"publisher": "Iranian Association of Geopolitics",
+"q": "Q3",
+"rank": 382
+},
+{
+"name": "India Quarterly",
+"issn": [
+"0975-2684",
+"0974-9284"
+],
+"publisher": "Indian Council of World Affairs",
+"q": "Q3",
+"rank": 383
+},
+{
+"name": "International Journal of Technology and Globalisation",
+"issn": [
+"1476-5667",
+"1741-8194"
+],
+"publisher": "Inderscience Enterprises Ltd",
+"q": "Q3",
+"rank": 384
+},
+{
+"name": "Vestnik RUDN. International Relations",
+"issn": [
+"2313-0660",
+"2313-0679"
+],
+"publisher": "RUDN University",
+"q": "Q3",
+"rank": 385
+},
+{
+"name": "International Journal",
+"issn": [
+"2052-465X",
+"0020-7020"
+],
+"publisher": "Canadian Institute of International Affairs",
+"q": "Q3",
+"rank": 386
+},
+{
+"name": "Europa XXI",
+"issn": [
+"1429-7132",
+"2300-8547"
+],
+"publisher": "Insitute of Geography and Spatial Organization Polish Academy of Sciences",
+"q": "Q3",
+"rank": 387
+},
+{
+"name": "European Review of International Studies",
+"issn": [
+"2196-7415",
+"2196-6923"
+],
+"publisher": "Brill Nijhoff",
+"q": "Q3",
+"rank": 388
+},
+{
+"name": "International Journal of Development and Conflict",
+"issn": [
+"2010-2690",
+"2010-2704"
+],
+"publisher": "Gokhale Institute of Politics and Economics",
+"q": "Q3",
+"rank": 389
+},
+{
+"name": "Norteamerica",
+"issn": [
+"1870-3550",
+"2448-7228"
+],
+"publisher": "Universidad Nacional Autonoma de Mexico",
+"q": "Q3",
+"rank": 390
+},
+{
+"name": "Revista de Pensamiento Estrategico y Seguridad CISDE",
+"issn": [
+"2529-8763"
+],
+"publisher": "United Academic Journals (UA Journals)",
+"q": "Q3",
+"rank": 391
+},
+{
+"name": "African Studies",
+"issn": [
+"0002-0184",
+"1469-2872"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q3",
+"rank": 392
+},
+{
+"name": "DiGeSt - Journal of Diversity and Gender Studies",
+"issn": [
+"2593-0281",
+"2593-0273"
+],
+"publisher": "Universiteit Gent",
+"q": "Q3",
+"rank": 393
+},
+{
+"name": "Lithuanian Annual Strategic Review",
+"issn": [
+"1648-8024",
+"2335-870X"
+],
+"publisher": "General Jonas Zemaitis Military Academy of Lithuania",
+"q": "Q3",
+"rank": 394
+},
+{
+"name": "International Journal of Parliamentary Studies",
+"issn": [
+"2666-8912",
+"2666-8904"
+],
+"publisher": "Brill Academic Publishers",
+"q": "Q3",
+"rank": 395
+},
+{
+"name": "Journal of Global South Studies",
+"issn": [
+"2476-1397",
+"2476-1419"
+],
+"publisher": "University of Florida Press",
+"q": "Q3",
+"rank": 396
+},
+{
+"name": "Connections",
+"issn": [
+"1812-1098",
+"1812-2973"
+],
+"publisher": "Partnership for Peace Consortium of Defense Academies and Security Studies Institutes",
+"q": "Q3",
+"rank": 397
+},
+{
+"name": "Revista Brasileira de Politica Internacional",
+"issn": [
+"1983-3121",
+"0034-7329"
+],
+"publisher": "INSTBRASILEIRORELACOESINT",
+"q": "Q3",
+"rank": 398
+},
+{
+"name": "Creativity Studies",
+"issn": [
+"2345-0487",
+"2345-0479"
+],
+"publisher": "Vilnius Gediminas Technical University",
+"q": "Q3",
+"rank": 399
+},
+{
+"name": "European Human Rights Law Review",
+"issn": [
+"1361-1526"
+],
+"publisher": "Sweet and Maxwell-Thomson Reuters",
+"q": "Q3",
+"rank": 400
+},
+{
+"name": "Journal on the Use of Force and International Law",
+"issn": [
+"2053-1702",
+"2053-1710"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q3",
+"rank": 401
+},
+{
+"name": "Comparative Southeast European Studies",
+"issn": [
+"2701-8199",
+"2701-8202"
+],
+"publisher": "Walter de Gruyter GmbH",
+"q": "Q3",
+"rank": 402
+},
+{
+"name": "Politics in Central Europe",
+"issn": [
+"1801-3422"
+],
+"publisher": "",
+"q": "Q3",
+"rank": 403
+},
+{
+"name": "Russian Politics",
+"issn": [
+"2451-8913",
+"2451-8921"
+],
+"publisher": "Brill Academic Publishers",
+"q": "Q3",
+"rank": 404
+},
+{
+"name": "Irish Studies in International Affairs",
+"issn": [
+"0332-1460",
+"2009-0072"
+],
+"publisher": "Royal Irish Academy",
+"q": "Q3",
+"rank": 405
+},
+{
+"name": "Colombia Internacional",
+"issn": [
+"1900-6004",
+"0121-5612"
+],
+"publisher": "Universidad de los Andes, Colombia",
+"q": "Q3",
+"rank": 406
+},
+{
+"name": "Diponegoro Law Review",
+"issn": [
+"2527-4031"
+],
+"publisher": "Diponegoro University",
+"q": "Q3",
+"rank": 407
+},
+{
+"name": "China Quarterly of International Strategic Studies",
+"issn": [
+"2377-7400",
+"2377-7419"
+],
+"publisher": "World Scientific Publishing Co. Pte Ltd",
+"q": "Q3",
+"rank": 408
+},
+{
+"name": "Sovremennaya Evropa",
+"issn": [
+"0201-7083"
+],
+"publisher": "Institute of Europe of Russian Academy of Sciences",
+"q": "Q3",
+"rank": 409
+},
+{
+"name": "International Organizations Law Review",
+"issn": [
+"1572-3739",
+"1572-3747"
+],
+"publisher": "Martinus Nijhoff Publishers",
+"q": "Q3",
+"rank": 410
+},
+{
+"name": "Journal of Regional Analysis and Policy",
+"issn": [
+"1090-4999"
+],
+"publisher": "University of Nebraska-Lincoln",
+"q": "Q3",
+"rank": 411
+},
+{
+"name": "Vestnik Volgogradskogo Gosudarstvennogo Universiteta, Seriia 4: Istoriia, Regionovedenie, Mezhdunarodnye Otnosheniia",
+"issn": [
+"1998-9938",
+"2312-8704"
+],
+"publisher": "Volgograd State University",
+"q": "Q3",
+"rank": 412
+},
+{
+"name": "Jurnal Suara Hukum",
+"issn": [
+"2656-5358",
+"2656-534X"
+],
+"publisher": "Faculty of Law Universitas Negeri Surabaya",
+"q": "Q3",
+"rank": 413
+},
+{
+"name": "Gestion y Politica Publica",
+"issn": [
+"1405-1079",
+"2448-9182"
+],
+"publisher": "Centro de Investigacion y Docencia Economicas A.C.",
+"q": "Q3",
+"rank": 414
+},
+{
+"name": "Postcolonial Studies",
+"issn": [
+"1466-1888",
+"1368-8790"
+],
+"publisher": "Routledge",
+"q": "Q3",
+"rank": 415
+},
+{
+"name": "Diplomacy and Statecraft",
+"issn": [
+"1557-301X",
+"0959-2296"
+],
+"publisher": "Routledge",
+"q": "Q3",
+"rank": 416
+},
+{
+"name": "International Journal of Taiwan Studies",
+"issn": [
+"2468-8800",
+"2468-8797"
+],
+"publisher": "Brill Academic Publishers",
+"q": "Q3",
+"rank": 417
+},
+{
+"name": "International Journal on Minority and Group Rights",
+"issn": [
+"1571-8115",
+"1385-4879"
+],
+"publisher": "Brill Academic Publishers",
+"q": "Q3",
+"rank": 418
+},
+{
+"name": "Leviathan (Germany)",
+"issn": [
+"1861-8588",
+"0340-0425"
+],
+"publisher": "Nomos Verlagsgesellschaft mbH und Co KG",
+"q": "Q3",
+"rank": 419
+},
+{
+"name": "Transnational Corporations",
+"issn": [
+"1014-9562"
+],
+"publisher": "UNCTAD United Nations Conference on Trade and Development",
+"q": "Q3",
+"rank": 420
+},
+{
+"name": "Social Research",
+"issn": [
+"0037-783X"
+],
+"publisher": "Johns Hopkins University Press",
+"q": "Q3",
+"rank": 421
+},
+{
+"name": "Vestnik MGIMO-Universiteta",
+"issn": [
+"2541-9099",
+"2071-8160"
+],
+"publisher": "MGIMO University",
+"q": "Q3",
+"rank": 422
+},
+{
+"name": "Canadian Journal of Latin American and Caribbean Studies",
+"issn": [
+"2333-1461",
+"0826-3663"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q3",
+"rank": 423
+},
+{
+"name": "Romanian Journal of European Affairs",
+"issn": [
+"1582-8271",
+"1841-4273"
+],
+"publisher": "European Institute of Romania",
+"q": "Q3",
+"rank": 424
+},
+{
+"name": "Asia-Pacific Review",
+"issn": [
+"1343-9006",
+"1469-2937"
+],
+"publisher": "Routledge",
+"q": "Q3",
+"rank": 425
+},
+{
+"name": "Israel Studies",
+"issn": [
+"1084-9513",
+"1527-201X"
+],
+"publisher": "Indiana University Press",
+"q": "Q3",
+"rank": 426
+},
+{
+"name": "Politikon",
+"issn": [
+"0258-9346",
+"1470-1014"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q3",
+"rank": 427
+},
+{
+"name": "Education and Self Development",
+"issn": [
+"1991-7740"
+],
+"publisher": "Kazan Federal University",
+"q": "Q3",
+"rank": 428
+},
+{
+"name": "Global Change, Peace and Security",
+"issn": [
+"1478-1166",
+"1478-1158"
+],
+"publisher": "Routledge",
+"q": "Q3",
+"rank": 429
+},
+{
+"name": "Revista Espanola de Ciencia Politica",
+"issn": [
+"2173-9870",
+"1575-6548"
+],
+"publisher": "Asociacion Espanola de Ciencia Politica y de la Administracion",
+"q": "Q3",
+"rank": 430
+},
+{
+"name": "Asian Affairs (United Kingdom)",
+"issn": [
+"0092-7678",
+"1940-1590"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q3",
+"rank": 431
+},
+{
+"name": "Economics of Peace and Security Journal",
+"issn": [
+"1749-852X"
+],
+"publisher": "EPS Publishing",
+"q": "Q3",
+"rank": 432
+},
+{
+"name": "Applied Cybersecurity and Internet Governance",
+"issn": [
+"2956-4395",
+"2956-3119"
+],
+"publisher": "NASK National Research Insitute",
+"q": "Q3",
+"rank": 433
+},
+{
+"name": "Journal of Punjab Studies",
+"issn": [
+"0971-5223"
+],
+"publisher": "University of California, Los Angeles",
+"q": "Q3",
+"rank": 434
+},
+{
+"name": "Baltic Journal of Economics",
+"issn": [
+"1406-099X",
+"2334-4385"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q3",
+"rank": 435
+},
+{
+"name": "Eastern Journal of European Studies",
+"issn": [
+"2068-6633",
+"2068-651X"
+],
+"publisher": "Alexandru Ioan Cuza University of Iasi",
+"q": "Q3",
+"rank": 436
+},
+{
+"name": "Revista CIDOB d'Afers Internacionals",
+"issn": [
+"2013-035X",
+"1133-6595"
+],
+"publisher": "CIDOB (Barcelona centre for international affairs)",
+"q": "Q3",
+"rank": 437
+},
+{
+"name": "Economia",
+"issn": [
+"1529-7470",
+"1533-6239"
+],
+"publisher": "LSE Press",
+"q": "Q3",
+"rank": 438
+},
+{
+"name": "Military Balance",
+"issn": [
+"1479-9022",
+"0459-7222"
+],
+"publisher": "Routledge",
+"q": "Q3",
+"rank": 439
+},
+{
+"name": "Southeast Asian Studies",
+"issn": [
+"2186-7275",
+"2423-8686"
+],
+"publisher": "Center for Southeast Asian Studies",
+"q": "Q3",
+"rank": 440
+},
+{
+"name": "Civil Szemle",
+"issn": [
+"3004-2119",
+"1786-3341"
+],
+"publisher": "Civil Szemle Foundation",
+"q": "Q3",
+"rank": 441
+},
+{
+"name": "Estudios Sociologicos",
+"issn": [
+"0185-4186",
+"2448-6442"
+],
+"publisher": "Colegio de Mexico, A.C., Departamento de Publicaciones",
+"q": "Q3",
+"rank": 442
+},
+{
+"name": "Economic and Political Weekly",
+"issn": [
+"2349-8846",
+"0012-9976"
+],
+"publisher": "Economic and Political Weekly",
+"q": "Q3",
+"rank": 443
+},
+{
+"name": "Journal of Muslim Minority Affairs",
+"issn": [
+"1469-9591",
+"1360-2004"
+],
+"publisher": "Routledge",
+"q": "Q3",
+"rank": 444
+},
+{
+"name": "International Journal for Research on Service-Learning and Community Engagement",
+"issn": [
+"2374-9466"
+],
+"publisher": "Tulane University",
+"q": "Q3",
+"rank": 445
+},
+{
+"name": "Muslim World",
+"issn": [
+"1478-1913",
+"0027-4909"
+],
+"publisher": "John Wiley and Sons Inc",
+"q": "Q3",
+"rank": 446
+},
+{
+"name": "Prophetic Law Review",
+"issn": [
+"2686-2379",
+"2686-3464"
+],
+"publisher": "Faculty of Law, Universitas Islam Indonesia",
+"q": "Q3",
+"rank": 447
+},
+{
+"name": "American Political Thought",
+"issn": [
+"2161-1599",
+"2161-1580"
+],
+"publisher": "University of Chicago Press",
+"q": "Q3",
+"rank": 448
+},
+{
+"name": "Journal of Global Slavery",
+"issn": [
+"2405-836X",
+"2405-8351"
+],
+"publisher": "Brill Academic Publishers",
+"q": "Q3",
+"rank": 449
+},
+{
+"name": "Diaspora Studies",
+"issn": [
+"0976-3457",
+"0973-9572"
+],
+"publisher": "Brill Academic Publishers",
+"q": "Q3",
+"rank": 450
+},
+{
+"name": "Nordic Journal of International Law",
+"issn": [
+"0902-7351",
+"1571-8107"
+],
+"publisher": "Martinus Nijhoff Publishers",
+"q": "Q3",
+"rank": 451
+},
+{
+"name": "Asia-Pacific Social Science Review",
+"issn": [
+"0119-8386"
+],
+"publisher": "De la Salle University",
+"q": "Q3",
+"rank": 452
+},
+{
+"name": "Balkan Social Science Review",
+"issn": [
+"1857-8772",
+"1857-8799"
+],
+"publisher": "Goce Delchev University of Shtip",
+"q": "Q3",
+"rank": 453
+},
+{
+"name": "Jurnal Litigasi",
+"issn": [
+"2442-2274"
+],
+"publisher": "Pasundan University",
+"q": "Q3",
+"rank": 454
+},
+{
+"name": "Africa Development/Afrique et Developpement",
+"issn": [
+"0850-3907"
+],
+"publisher": "Council for the Development of Social Science Research in Africa",
+"q": "Q3",
+"rank": 455
+},
+{
+"name": "European Review",
+"issn": [
+"1062-7987",
+"1474-0575"
+],
+"publisher": "Cambridge University Press",
+"q": "Q3",
+"rank": 456
+},
+{
+"name": "Global Jurist",
+"issn": [
+"1934-2640"
+],
+"publisher": "Walter de Gruyter GmbH",
+"q": "Q3",
+"rank": 457
+},
+{
+"name": "Interdisciplinary Political Studies",
+"issn": [
+"2039-8573"
+],
+"publisher": "University of Salento",
+"q": "Q3",
+"rank": 458
+},
+{
+"name": "Bylye Gody",
+"issn": [
+"2310-0028",
+"2073-9745"
+],
+"publisher": "Cherkas Global University Press",
+"q": "Q3",
+"rank": 459
+},
+{
+"name": "Canadian Journal of European and Russian Studies",
+"issn": [
+"2562-8429"
+],
+"publisher": "Carleton University - Centre for European Studies",
+"q": "Q3",
+"rank": 460
+},
+{
+"name": "Juridical Tribune - Review of Comparative and International Law",
+"issn": [
+"3008-637X"
+],
+"publisher": "Society of Juridical and Administrative Sciences",
+"q": "Q3",
+"rank": 461
+},
+{
+"name": "Issues and Studies",
+"issn": [
+"2529-802X",
+"1013-2511"
+],
+"publisher": "World Scientific Publishing Co. Pte Ltd",
+"q": "Q3",
+"rank": 462
+},
+{
+"name": "Africa Review",
+"issn": [
+"0974-4061",
+"0974-4053"
+],
+"publisher": "Brill Academic Publishers",
+"q": "Q3",
+"rank": 463
+},
+{
+"name": "Anarchist Studies",
+"issn": [
+"0967-3393",
+"2633-8270"
+],
+"publisher": "Lawrence and Wishart",
+"q": "Q3",
+"rank": 464
+},
+{
+"name": "Ensayos Sobre Politica Economica",
+"issn": [
+"0120-4483",
+"2665-1327"
+],
+"publisher": "Banco de la Republica",
+"q": "Q3",
+"rank": 465
+},
+{
+"name": "Political Anthropological Research on International Social Sciences",
+"issn": [
+"2590-3284",
+"2590-3276"
+],
+"publisher": "Brill Academic Publishers",
+"q": "Q3",
+"rank": 466
+},
+{
+"name": "Journal of Liberty and International Affairs",
+"issn": [
+"1857-9760"
+],
+"publisher": "Institute for Research and European Studies",
+"q": "Q3",
+"rank": 467
+},
+{
+"name": "Korean Journal of International Studies",
+"issn": [
+"2288-5072",
+"2233-470X"
+],
+"publisher": "The Korean Association of International Studies",
+"q": "Q3",
+"rank": 468
+},
+{
+"name": "Terra Economicus",
+"issn": [
+"2410-4531",
+"2073-6606"
+],
+"publisher": "Southern Federal University",
+"q": "Q3",
+"rank": 469
+},
+{
+"name": "International Journal of Public Policy",
+"issn": [
+"1740-0600",
+"1740-0619"
+],
+"publisher": "Inderscience Enterprises Ltd",
+"q": "Q3",
+"rank": 470
+},
+{
+"name": "Journal of Territorial and Maritime Studies",
+"issn": [
+"2288-6834"
+],
+"publisher": "McFarland and Company, Inc",
+"q": "Q3",
+"rank": 471
+},
+{
+"name": "Studies in Media and Communication",
+"issn": [
+"2325-808X",
+"2325-8071"
+],
+"publisher": "Redfame Publishing Inc.",
+"q": "Q3",
+"rank": 472
+},
+{
+"name": "Historia Constitucional",
+"issn": [
+"1576-4729"
+],
+"publisher": "Seminario de Historia Constitucional \"Martinez Marina\"",
+"q": "Q3",
+"rank": 473
+},
+{
+"name": "Maritime Affairs",
+"issn": [
+"1946-6609",
+"0973-3159"
+],
+"publisher": "Routledge",
+"q": "Q3",
+"rank": 474
+},
+{
+"name": "Acta Oeconomica",
+"issn": [
+"0001-6373",
+"1588-2659"
+],
+"publisher": "Akademiai Kiado ZRt.",
+"q": "Q3",
+"rank": 475
+},
+{
+"name": "Izquierdas",
+"issn": [
+"0718-5049"
+],
+"publisher": "Ariadna Ediciones",
+"q": "Q3",
+"rank": 476
+},
+{
+"name": "Age of Human Rights Journal",
+"issn": [
+"2340-9592"
+],
+"publisher": "Universidad de Jaen",
+"q": "Q3",
+"rank": 477
+},
+{
+"name": "Iberoamerica (Russian Federation)",
+"issn": [
+"2075-9711",
+"2076-8400"
+],
+"publisher": "Institute of Latin American Studies, Russian Academy of Sciences",
+"q": "Q3",
+"rank": 478
+},
+{
+"name": "Journal of War and Culture Studies",
+"issn": [
+"1752-6272",
+"1752-6280"
+],
+"publisher": "Maney Publishing",
+"q": "Q3",
+"rank": 479
+},
+{
+"name": "Herald of the Russian Academy of Sciences",
+"issn": [
+"1555-6492",
+"1019-3316"
+],
+"publisher": "Pleiades Publishing",
+"q": "Q3",
+"rank": 480
+},
+{
+"name": "International Journal of Cuban Studies",
+"issn": [
+"1756-3461",
+"1756-347X"
+],
+"publisher": "Pluto Journals",
+"q": "Q3",
+"rank": 481
+},
+{
+"name": "Asia-Pacific Journal: Japan Focus",
+"issn": [
+"1557-4660"
+],
+"publisher": "Cambridge University Press",
+"q": "Q3",
+"rank": 482
+},
+{
+"name": "Analisis Politico",
+"issn": [
+"0121-4705"
+],
+"publisher": "Universidad Nacional de Colombia",
+"q": "Q3",
+"rank": 483
+},
+{
+"name": "Journal of Globalization Studies",
+"issn": [
+"2075-8103"
+],
+"publisher": "Uchitel Publishing House",
+"q": "Q3",
+"rank": 484
+},
+{
+"name": "Nuova Antologia Militare",
+"issn": [
+"2704-9795"
+],
+"publisher": "Gruppo editoriale Tab S.r.l.",
+"q": "Q3",
+"rank": 485
+},
+{
+"name": "Revue d'Economie Politique",
+"issn": [
+"0373-2630"
+],
+"publisher": "Editions Dalloz Sirey",
+"q": "Q3",
+"rank": 486
+},
+{
+"name": "Contemporary European Politics",
+"issn": [
+"2833-0188"
+],
+"publisher": "John Wiley and Sons Inc",
+"q": "Q3",
+"rank": 487
+},
+{
+"name": "Information and Media",
+"issn": [
+"2783-6207"
+],
+"publisher": "Vilnius University Press",
+"q": "Q3",
+"rank": 488
+},
+{
+"name": "Journal of Strategic Security",
+"issn": [
+"1944-0472",
+"1944-0464"
+],
+"publisher": "Henlley-Putnam University Press",
+"q": "Q3",
+"rank": 489
+},
+{
+"name": "Laboratorium: Russian Review of Social Research",
+"issn": [
+"2078-1938",
+"2076-8214"
+],
+"publisher": "Institute for European Russian and Eurasian Studies, The George Washington University",
+"q": "Q3",
+"rank": 490
+},
+{
+"name": "Perspectives on Global Development and Technology",
+"issn": [
+"1569-1497",
+"1569-1500"
+],
+"publisher": "Brill Academic Publishers",
+"q": "Q3",
+"rank": 491
+},
+{
+"name": "Thammasat Review",
+"issn": [
+"0859-5747",
+"2630-0303"
+],
+"publisher": "Thammasat University",
+"q": "Q3",
+"rank": 492
+},
+{
+"name": "Asian Journal of Peacebuilding",
+"issn": [
+"2288-2707",
+"2288-2693"
+],
+"publisher": "Seoul National University - Institute for Peace and Unification Studies",
+"q": "Q3",
+"rank": 493
+},
+{
+"name": "Politique Europeenne",
+"issn": [
+"1623-6297",
+"2105-2875"
+],
+"publisher": "Pepper-L'Harmattan",
+"q": "Q3",
+"rank": 494
+},
+{
+"name": "Law and Practice of International Courts and Tribunals",
+"issn": [
+"1569-1853",
+"1571-8034"
+],
+"publisher": "Brill Academic Publishers",
+"q": "Q3",
+"rank": 495
+},
+{
+"name": "Problemy Polityki Spolecznej",
+"issn": [
+"2719-7328",
+"1640-1808"
+],
+"publisher": "Faculty of Political Science and International Studies, University of Warsaw",
+"q": "Q3",
+"rank": 496
+},
+{
+"name": "International Journal of Euro-Mediterranean Studies",
+"issn": [
+"2232-6022",
+"1855-3362"
+],
+"publisher": "EMUNI University",
+"q": "Q3",
+"rank": 497
+},
+{
+"name": "Regions and Cohesion",
+"issn": [
+"2152-906X",
+"2152-9078"
+],
+"publisher": "Berghahn Journals",
+"q": "Q3",
+"rank": 498
+},
+{
+"name": "Religion and Human Rights",
+"issn": [
+"1871-0328",
+"1871-031X"
+],
+"publisher": "Martinus Nijhoff Publishers",
+"q": "Q3",
+"rank": 499
+},
+{
+"name": "African Journal of Legal Studies",
+"issn": [
+"1708-7384",
+"2210-9730"
+],
+"publisher": "Brill Academic Publishers",
+"q": "Q3",
+"rank": 500
+},
+{
+"name": "International Journal of Iberian Studies",
+"issn": [
+"1758-9150",
+"1364-971X"
+],
+"publisher": "Intellect Ltd.",
+"q": "Q3",
+"rank": 501
+},
+{
+"name": "International Quarterly for Asian Studies",
+"issn": [
+"2566-686X",
+"2566-6878"
+],
+"publisher": "Arnold-Bergstraesser-Institute",
+"q": "Q3",
+"rank": 502
+},
+{
+"name": "World Review of Political Economy",
+"issn": [
+"2042-8928",
+"2042-891X"
+],
+"publisher": "Pluto Journals",
+"q": "Q3",
+"rank": 503
+},
+{
+"name": "International Journal of Law and Society",
+"issn": [
+"2827-9050",
+"2827-9042"
+],
+"publisher": "CV Najaha",
+"q": "Q3",
+"rank": 504
+},
+{
+"name": "Journal of Private International Law",
+"issn": [
+"1757-8418",
+"1744-1048"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q3",
+"rank": 505
+},
+{
+"name": "Copenhagen Journal of Asian Studies",
+"issn": [
+"1395-4199"
+],
+"publisher": "Copenhagen Business School",
+"q": "Q3",
+"rank": 506
+},
+{
+"name": "Desarrollo y Sociedad",
+"issn": [
+"0120-3584",
+"1900-7760"
+],
+"publisher": "Universidad de los Andes, Colombia",
+"q": "Q3",
+"rank": 507
+},
+{
+"name": "Muslim World Journal of Human Rights",
+"issn": [
+"1554-4419",
+"2194-6558"
+],
+"publisher": "Walter de Gruyter GmbH",
+"q": "Q3",
+"rank": 508
+},
+{
+"name": "Revista de Economia Mundial",
+"issn": [
+"2340-4264",
+"1576-0162"
+],
+"publisher": "Universidad de Huelva",
+"q": "Q3",
+"rank": 509
+},
+{
+"name": "Journal of African Union Studies",
+"issn": [
+"2050-4306",
+"2050-4292"
+],
+"publisher": "Adonis &amp; Abbey Publishers Ltd.",
+"q": "Q3",
+"rank": 510
+},
+{
+"name": "Perspektiven der Wirtschaftspolitik",
+"issn": [
+"1465-6493",
+"1468-2516"
+],
+"publisher": "Walter de Gruyter GmbH",
+"q": "Q3",
+"rank": 511
+},
+{
+"name": "Philippine Political Science Journal",
+"issn": [
+"0115-4451",
+"2165-025X"
+],
+"publisher": "Brill Academic Publishers",
+"q": "Q3",
+"rank": 512
+},
+{
+"name": "Twentieth-Century China",
+"issn": [
+"1521-5385",
+"1940-5065"
+],
+"publisher": "Johns Hopkins University Press",
+"q": "Q3",
+"rank": 513
+},
+{
+"name": "Journal of Intelligence History",
+"issn": [
+"1616-1262",
+"2169-5601"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q3",
+"rank": 514
+},
+{
+"name": "Indonesian State Law Review",
+"issn": [
+"2654-8763",
+"2654-3125"
+],
+"publisher": "Universitas Negeri Semarang",
+"q": "Q3",
+"rank": 515
+},
+{
+"name": "Journal of Public and International Affairs",
+"issn": [
+"1070-521X"
+],
+"publisher": "Princeton University",
+"q": "Q3",
+"rank": 516
+},
+{
+"name": "Vestnik Sankt-Peterburgskogo Universiteta Vostokovedenie i Afrikanistika",
+"issn": [
+"2587-5892",
+"2074-1227"
+],
+"publisher": "Saint Petersburg State University",
+"q": "Q3",
+"rank": 517
+},
+{
+"name": "International Arbitration Law Review",
+"issn": [
+"1367-8272"
+],
+"publisher": "Thomson Reuters",
+"q": "Q3",
+"rank": 518
+},
+{
+"name": "IPPR Progressive Review",
+"issn": [
+"2573-2331",
+"2573-2323"
+],
+"publisher": "John Wiley and Sons Inc",
+"q": "Q3",
+"rank": 519
+},
+{
+"name": "Journal of Cold War Studies",
+"issn": [
+"1531-3298",
+"1520-3972"
+],
+"publisher": "MIT Press",
+"q": "Q3",
+"rank": 520
+},
+{
+"name": "Asian Journal of WTO and International Health Law and Policy",
+"issn": [
+"1819-5164"
+],
+"publisher": "National Taiwan University (IEEB)",
+"q": "Q3",
+"rank": 521
+},
+{
+"name": "African Renaissance",
+"issn": [
+"2516-5305",
+"1744-2532"
+],
+"publisher": "Adonis and Abbey Publishers Ltd",
+"q": "Q3",
+"rank": 522
+},
+{
+"name": "Strategic Analysis",
+"issn": [
+"0970-0161",
+"1754-0054"
+],
+"publisher": "Routledge",
+"q": "Q3",
+"rank": 523
+},
+{
+"name": "Asia Pacific Issues",
+"issn": [
+"1522-0966"
+],
+"publisher": "East-West Center",
+"q": "Q3",
+"rank": 524
+},
+{
+"name": "Obrana a Strategie",
+"issn": [
+"1802-7199",
+"1214-6463"
+],
+"publisher": "University of Defence",
+"q": "Q3",
+"rank": 525
+},
+{
+"name": "Pouvoirs: Revue d'Etudes Constitutionnelles et Politiques",
+"issn": [
+"2101-0390",
+"0152-0768"
+],
+"publisher": "Editions du Seuil",
+"q": "Q3",
+"rank": 526
+},
+{
+"name": "Revista de Derecho Comunitario Europeo",
+"issn": [
+"1989-5569",
+"1138-4026"
+],
+"publisher": "Centro de Estudios Politicos y Constitucionales",
+"q": "Q3",
+"rank": 527
+},
+{
+"name": "Journal of Modern Jewish Studies",
+"issn": [
+"1472-5886",
+"1472-5894"
+],
+"publisher": "Routledge",
+"q": "Q3",
+"rank": 528
+},
+{
+"name": "Holocaust and Genocide Studies",
+"issn": [
+"1476-7937",
+"8756-6583"
+],
+"publisher": "Oxford University Press",
+"q": "Q3",
+"rank": 529
+},
+{
+"name": "Human Rights in the Global South",
+"issn": [
+"2962-5556"
+],
+"publisher": "Serikat Pengajar Hak Asasi Manusia Indonesia",
+"q": "Q3",
+"rank": 530
+},
+{
+"name": "Krakowskie Studia z Historii Panstwa i Prawa",
+"issn": [
+"2084-4131",
+"2084-4115"
+],
+"publisher": "Jagiellonian University Press",
+"q": "Q3",
+"rank": 531
+},
+{
+"name": "Japanese Studies",
+"issn": [
+"1037-1397",
+"1469-9338"
+],
+"publisher": "Routledge",
+"q": "Q3",
+"rank": 532
+},
+{
+"name": "Cahiers du Monde Russe",
+"issn": [
+"1252-6576",
+"1777-5388"
+],
+"publisher": "College de France, Ecole des Hautes Etudes en Sciences Sociales (E H E S S)",
+"q": "Q3",
+"rank": 533
+},
+{
+"name": "International Studies",
+"issn": [
+"0973-0702",
+"0020-8817"
+],
+"publisher": "Sage Publications India Pvt. Ltd",
+"q": "Q3",
+"rank": 534
+},
+{
+"name": "Estudios de Derecho",
+"issn": [
+"2145-6151",
+"0120-1867"
+],
+"publisher": "Universidad de Antioquia",
+"q": "Q4",
+"rank": 535
+},
+{
+"name": "Journal of Universal History Studies",
+"issn": [
+"2667-4432"
+],
+"publisher": "",
+"q": "Q4",
+"rank": 536
+},
+{
+"name": "Modern Judaism",
+"issn": [
+"1086-3273",
+"0276-1114"
+],
+"publisher": "Oxford University Press",
+"q": "Q4",
+"rank": 537
+},
+{
+"name": "Online Journal Modelling the New Europe",
+"issn": [
+"2247-0514"
+],
+"publisher": "Faculty of European Studies",
+"q": "Q4",
+"rank": 538
+},
+{
+"name": "Journal of Economic Cooperation and Development",
+"issn": [
+"1308-7800"
+],
+"publisher": "Statistical Economic and Social Research and Training Centre for Islamic Countries",
+"q": "Q4",
+"rank": 539
+},
+{
+"name": "Middle East Journal of Culture and Communication",
+"issn": [
+"1873-9857",
+"1873-9865"
+],
+"publisher": "Brill Academic Publishers",
+"q": "Q4",
+"rank": 540
+},
+{
+"name": "Mezhdunarodnye Protsessy",
+"issn": [
+"1728-2756",
+"1811-2773"
+],
+"publisher": "Academic Educational Forum on International Relations",
+"q": "Q4",
+"rank": 541
+},
+{
+"name": "Politicka Misao",
+"issn": [
+"1846-8721",
+"0032-3241"
+],
+"publisher": "Faculty of Political Sciences, University of Zagreb",
+"q": "Q4",
+"rank": 542
+},
+{
+"name": "Internasjonal Politikk",
+"issn": [
+"1891-1757",
+"0020-577X"
+],
+"publisher": "Cappelen Damm Akademisk",
+"q": "Q4",
+"rank": 543
+},
+{
+"name": "Migracijske i Etnicke Teme",
+"issn": [
+"1848-9184",
+"1333-2546"
+],
+"publisher": "",
+"q": "Q4",
+"rank": 544
+},
+{
+"name": "Strategic Comments",
+"issn": [
+"1356-7888"
+],
+"publisher": "Routledge",
+"q": "Q4",
+"rank": 545
+},
+{
+"name": "Australian Journal of Politics and History",
+"issn": [
+"0004-9522",
+"1467-8497"
+],
+"publisher": "Wiley-Blackwell Publishing Ltd",
+"q": "Q4",
+"rank": 546
+},
+{
+"name": "Cold War History",
+"issn": [
+"1468-2745",
+"1743-7962"
+],
+"publisher": "Routledge",
+"q": "Q4",
+"rank": 547
+},
+{
+"name": "International Journal of China Studies",
+"issn": [
+"2180-3250"
+],
+"publisher": "Institute of China Studies",
+"q": "Q4",
+"rank": 548
+},
+{
+"name": "Slovak Journal of Political Sciences",
+"issn": [
+"1335-9096"
+],
+"publisher": "University of Saints Cyril and Methodius in Trnava - Faculty of Social Sciences",
+"q": "Q4",
+"rank": 549
+},
+{
+"name": "Cuadernos Europeos de Deusto",
+"issn": [
+"1130-8354",
+"2445-3587"
+],
+"publisher": "Universidad de Deusto",
+"q": "Q4",
+"rank": 550
+},
+{
+"name": "Military Operations Research (United States)",
+"issn": [
+"1082-5983",
+"2163-2758"
+],
+"publisher": "Military Operations Research Society",
+"q": "Q4",
+"rank": 551
+},
+{
+"name": "Australian and New Zealand Journal of European Studies",
+"issn": [
+"1836-1803",
+"1837-2147"
+],
+"publisher": "European Studies Association of Australia and New Zealand (ESAANZ)",
+"q": "Q4",
+"rank": 552
+},
+{
+"name": "Journal of Comparative Asian Development",
+"issn": [
+"1533-9114",
+"2150-5403"
+],
+"publisher": "IGI Global Publishing",
+"q": "Q4",
+"rank": 553
+},
+{
+"name": "Masalah-Masalah Hukum",
+"issn": [
+"2086-2695",
+"2527-4716"
+],
+"publisher": "Diponegoro University",
+"q": "Q4",
+"rank": 554
+},
+{
+"name": "Revista Justicia y Derecho",
+"issn": [
+"0719-9392"
+],
+"publisher": "Universidad Autonoma de Chile",
+"q": "Q4",
+"rank": 555
+},
+{
+"name": "Hamdard Islamicus",
+"issn": [
+"0250-7196"
+],
+"publisher": "Hamdard National Foundation",
+"q": "Q4",
+"rank": 556
+},
+{
+"name": "Journal of Advanced Military Studies",
+"issn": [
+"2770-2596",
+"2770-260X"
+],
+"publisher": "Marine Corps University Press",
+"q": "Q4",
+"rank": 557
+},
+{
+"name": "Revista d'Estudis Autonomics i Federals",
+"issn": [
+"1886-2632",
+"2014-8658"
+],
+"publisher": "Institut d'Estudis de l'Autogovern",
+"q": "Q4",
+"rank": 558
+},
+{
+"name": "International Conference on eDemocracy and eGovernment, ICEDEG",
+"issn": [
+"2573-1998",
+"2573-2005"
+],
+"publisher": "Institute of Electrical and Electronics Engineers Inc.",
+"q": "Q4",
+"rank": 559
+},
+{
+"name": "Journal of European Integration History",
+"issn": [
+"0947-9511"
+],
+"publisher": "Nomos Verlagsgesellschaft mbH und Co KG",
+"q": "Q4",
+"rank": 560
+},
+{
+"name": "Revija Za Socijalnu Politiku",
+"issn": [
+"1845-6014",
+"1330-2965"
+],
+"publisher": "Faculty of Political Sciences, University of Zagreb",
+"q": "Q4",
+"rank": 561
+},
+{
+"name": "Analise Social",
+"issn": [
+"0003-2573",
+"2182-2999"
+],
+"publisher": "Instituto de Ciencias Sociais da Universidade de Lisboa",
+"q": "Q4",
+"rank": 562
+},
+{
+"name": "Political Economy of Communication",
+"issn": [
+"2357-1705"
+],
+"publisher": "International Association of Media Communication Research",
+"q": "Q4",
+"rank": 563
+},
+{
+"name": "Politologija",
+"issn": [
+"1392-1681",
+"2424-6034"
+],
+"publisher": "Vilnius University Press",
+"q": "Q4",
+"rank": 564
+},
+{
+"name": "European Journal of East Asian Studies",
+"issn": [
+"1570-0615",
+"1568-0584"
+],
+"publisher": "Brill Academic Publishers",
+"q": "Q4",
+"rank": 565
+},
+{
+"name": "Historical Studies in Industrial Relations",
+"issn": [
+"2049-4459",
+"1362-1572"
+],
+"publisher": "Liverpool University Press",
+"q": "Q4",
+"rank": 566
+},
+{
+"name": "Journal Global Policy and Governance",
+"issn": [
+"2194-7759",
+"2194-7740"
+],
+"publisher": "Transition Academia Press",
+"q": "Q4",
+"rank": 567
+},
+{
+"name": "European Studies: The Review of European Law, Economics and Politics",
+"issn": [
+"2464-6695",
+"1805-8809"
+],
+"publisher": "Palacky University Olomouc",
+"q": "Q4",
+"rank": 568
+},
+{
+"name": "Cultural History",
+"issn": [
+"2045-2918",
+"2045-290X"
+],
+"publisher": "Edinburgh University Press",
+"q": "Q4",
+"rank": 569
+},
+{
+"name": "Central Eurasia Studies",
+"issn": [
+"2008-0867",
+"2345-3117"
+],
+"publisher": "University of Tehran",
+"q": "Q4",
+"rank": 570
+},
+{
+"name": "Journal of Global Faultlines",
+"issn": [
+"2054-2089",
+"2397-7825"
+],
+"publisher": "Pluto Journals",
+"q": "Q4",
+"rank": 571
+},
+{
+"name": "Politique Africaine",
+"issn": [
+"0244-7827",
+"2264-5047"
+],
+"publisher": "Editions Karthala",
+"q": "Q4",
+"rank": 572
+},
+{
+"name": "Economia y Politica",
+"issn": [
+"0719-4714",
+"0719-4803"
+],
+"publisher": "Universidad Adolfo Ibanez",
+"q": "Q4",
+"rank": 573
+},
+{
+"name": "Acta Universitatis Carolinae Studia Territorialia",
+"issn": [
+"1213-4449",
+"2336-3231"
+],
+"publisher": "Karolinum - Nakladatelstvi Univerzity Karlovy",
+"q": "Q4",
+"rank": 574
+},
+{
+"name": "Janus.net",
+"issn": [
+"1647-7251"
+],
+"publisher": "OBSERVARE - Observatorio de Relacoes Exteriores (Observatory for External Relations)",
+"q": "Q4",
+"rank": 575
+},
+{
+"name": "Tirtayasa Journal of International Law",
+"issn": [
+"2961-8355",
+"2961-8061"
+],
+"publisher": "Sultan Ageng Tirtayasa University",
+"q": "Q4",
+"rank": 576
+},
+{
+"name": "Politica y Gobierno",
+"issn": [
+"1405-1060",
+"1665-2037"
+],
+"publisher": "Centro de Investigacion y Docencia Economicas A.C.",
+"q": "Q4",
+"rank": 577
+},
+{
+"name": "Przeglad Strategiczny",
+"issn": [
+"2084-6991"
+],
+"publisher": "Wydawnictwo Naukowe WNPiD UAM",
+"q": "Q4",
+"rank": 578
+},
+{
+"name": "Revista UNISCI",
+"issn": [
+"2386-9453"
+],
+"publisher": "UNISCI",
+"q": "Q4",
+"rank": 579
+},
+{
+"name": "Ojkumena Regional Researches",
+"issn": [
+"1998-6785"
+],
+"publisher": "Vladivostok State University",
+"q": "Q4",
+"rank": 580
+},
+{
+"name": "Studia Politica",
+"issn": [
+"1582-4551"
+],
+"publisher": "Universitatea din Bucuresti",
+"q": "Q4",
+"rank": 581
+},
+{
+"name": "Geopolitica(s)",
+"issn": [
+"2172-7155",
+"2172-3958"
+],
+"publisher": "Universidad Complutense Madrid",
+"q": "Q4",
+"rank": 582
+},
+{
+"name": "Journal of Human Security",
+"issn": [
+"1835-3800"
+],
+"publisher": "",
+"q": "Q4",
+"rank": 583
+},
+{
+"name": "Mexico y la Cuenca del Pacifico",
+"issn": [
+"1665-0174",
+"2007-5308"
+],
+"publisher": "Universidad de Guadalajara",
+"q": "Q4",
+"rank": 584
+},
+{
+"name": "Annali di Ca Foscari Serie Orientale",
+"issn": [
+"2385-3042"
+],
+"publisher": "Edizioni Ca' Foscari",
+"q": "Q4",
+"rank": 585
+},
+{
+"name": "Brazilian Journal of International Law",
+"issn": [
+"2236-997X",
+"2237-1036"
+],
+"publisher": "Centro Universitario de Brasilia",
+"q": "Q4",
+"rank": 586
+},
+{
+"name": "Journal of Muslim Philanthropy and Civil Society",
+"issn": [
+"2572-6544"
+],
+"publisher": "Indiana University Press",
+"q": "Q4",
+"rank": 587
+},
+{
+"name": "Lampung Journal of International Law",
+"issn": [
+"2723-2603",
+"2656-6532"
+],
+"publisher": "Universitas Lampung Faculty of Law",
+"q": "Q4",
+"rank": 588
+},
+{
+"name": "Southeastern Europe",
+"issn": [
+"0094-4467",
+"1876-3332"
+],
+"publisher": "Brill Academic Publishers",
+"q": "Q4",
+"rank": 589
+},
+{
+"name": "African Review (Tanzania)",
+"issn": [
+"1821-889X",
+"0856-0056"
+],
+"publisher": "Brill Academic Publishers",
+"q": "Q4",
+"rank": 590
+},
+{
+"name": "Codrul Cosminului",
+"issn": [
+"1224-032X",
+"2067-5860"
+],
+"publisher": "Universitatea \"Stefan cel Mare\" din Suceava",
+"q": "Q4",
+"rank": 591
+},
+{
+"name": "Journal of Transatlantic Studies",
+"issn": [
+"1754-1018",
+"1479-4012"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q4",
+"rank": 592
+},
+{
+"name": "Journal on Ethnopolitics and Minority Issues in Europe",
+"issn": [
+"1617-5247"
+],
+"publisher": "European Centre for Minority Issues",
+"q": "Q4",
+"rank": 593
+},
+{
+"name": "International Law Discourse in Southeast Asia",
+"issn": [
+"2830-0297",
+"2829-9655"
+],
+"publisher": "Universitas Negeri Semarang",
+"q": "Q4",
+"rank": 594
+},
+{
+"name": "Revista Electronica Iberoamericana",
+"issn": [
+"1988-0618"
+],
+"publisher": "Universidad Carlos III de Madrid",
+"q": "Q4",
+"rank": 595
+},
+{
+"name": "Asia Maior",
+"issn": [
+"2385-2526",
+"2612-6680"
+],
+"publisher": "Viella",
+"q": "Q4",
+"rank": 596
+},
+{
+"name": "Connexe",
+"issn": [
+"2673-2750",
+"2406-5749"
+],
+"publisher": "University of Geneva",
+"q": "Q4",
+"rank": 597
+},
+{
+"name": "Global South",
+"issn": [
+"1932-8656",
+"1932-8648"
+],
+"publisher": "Indiana University Press",
+"q": "Q4",
+"rank": 598
+},
+{
+"name": "Asia Pacific Journal on Human Rights and the Law",
+"issn": [
+"1388-1906",
+"1571-8158"
+],
+"publisher": "Martinus Nijhoff Publishers",
+"q": "Q4",
+"rank": 599
+},
+{
+"name": "Caribbean Quarterly",
+"issn": [
+"0008-6495",
+"2470-6302"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q4",
+"rank": 600
+},
+{
+"name": "Journal of Global Diaspora and Media",
+"issn": [
+"2632-5853",
+"2632-5861"
+],
+"publisher": "Intellect Ltd.",
+"q": "Q4",
+"rank": 601
+},
+{
+"name": "Notebooks: The Journal for Studies on Power",
+"issn": [
+"2666-7177",
+"2666-7185"
+],
+"publisher": "Brill Academic Publishers",
+"q": "Q4",
+"rank": 602
+},
+{
+"name": "Vostok (Oriens)",
+"issn": [
+"0869-1908"
+],
+"publisher": "Russian Academy of Sciences",
+"q": "Q4",
+"rank": 603
+},
+{
+"name": "Applied Econometrics and International Development",
+"issn": [
+"1578-4487"
+],
+"publisher": "Euro-American Association of Economic Development Studies",
+"q": "Q4",
+"rank": 604
+},
+{
+"name": "Revue Internationale de Politique Comparee",
+"issn": [
+"1370-0731",
+"1782-1533"
+],
+"publisher": "De Boeck Supérieur",
+"q": "Q4",
+"rank": 605
+},
+{
+"name": "Tamkang Journal of International Affairs",
+"issn": [
+"1027-4979"
+],
+"publisher": "Tamkang University",
+"q": "Q4",
+"rank": 606
+},
+{
+"name": "Canadian Yearbook of International Law. Annuaire Canadien de Droit International",
+"issn": [
+"1925-0169",
+"0069-0058"
+],
+"publisher": "Cambridge University Press",
+"q": "Q4",
+"rank": 607
+},
+{
+"name": "Journal of Israeli History",
+"issn": [
+"1744-0548",
+"1353-1042"
+],
+"publisher": "Routledge",
+"q": "Q4",
+"rank": 608
+},
+{
+"name": "Confluences Mediterranee",
+"issn": [
+"1148-2664",
+"2102-5991"
+],
+"publisher": "Pepper-L'Harmattan",
+"q": "Q4",
+"rank": 609
+},
+{
+"name": "Critique Internationale",
+"issn": [
+"1290-7839"
+],
+"publisher": "Presses de Sciences Po",
+"q": "Q4",
+"rank": 610
+},
+{
+"name": "East European Jewish Affairs",
+"issn": [
+"1743-971X",
+"1350-1674"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q4",
+"rank": 611
+},
+{
+"name": "Journal of Austrian-American History",
+"issn": [
+"2475-0913",
+"2475-0905"
+],
+"publisher": "Penn State University Press",
+"q": "Q4",
+"rank": 612
+},
+{
+"name": "Journal of Multidisciplinary Studies in Human Rights and Science",
+"issn": [
+"2752-1400"
+],
+"publisher": "Knowmad Institut",
+"q": "Q4",
+"rank": 613
+},
+{
+"name": "Central Europe",
+"issn": [
+"1479-0963",
+"1745-8218"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q4",
+"rank": 614
+},
+{
+"name": "Journal of Shi'a Islamic Studies",
+"issn": [
+"1748-9423"
+],
+"publisher": "The Islamic College",
+"q": "Q4",
+"rank": 615
+},
+{
+"name": "Review of Disability Studies An International Journal",
+"issn": [
+"1552-9215",
+"1553-3697"
+],
+"publisher": "University of Hawai'i at Manoa Center on Disability Studies",
+"q": "Q4",
+"rank": 616
+},
+{
+"name": "Revue d'Etudes Comparatives Est-Ouest",
+"issn": [
+"0338-0599"
+],
+"publisher": "Presses Universitaires de France",
+"q": "Q4",
+"rank": 617
+},
+{
+"name": "Studia Historiae Oeconomicae",
+"issn": [
+"0081-6485",
+"2353-7515"
+],
+"publisher": "Uniwersytet im. Adama Mickiewicza w Poznaniu",
+"q": "Q4",
+"rank": 618
+},
+{
+"name": "Taiwanese Political Science Review",
+"issn": [
+"1027-0221"
+],
+"publisher": "Taiwanese Political Science Association",
+"q": "Q4",
+"rank": 619
+},
+{
+"name": "Analele Universitatii din Bucuresti, Seria Stiinte Politice",
+"issn": [
+"1582-2486",
+"2821-8078"
+],
+"publisher": "Bucharest University Press",
+"q": "Q4",
+"rank": 620
+},
+{
+"name": "Journal of Global Postcolonial Studies",
+"issn": [
+"2643-8380",
+"2643-8399"
+],
+"publisher": "University of Florida Press",
+"q": "Q4",
+"rank": 621
+},
+{
+"name": "Arab Studies Quarterly",
+"issn": [
+"0271-3519",
+"2043-6920"
+],
+"publisher": "Pluto Journals",
+"q": "Q4",
+"rank": 622
+},
+{
+"name": "Austral: Brazilian Journal of Strategy and International Relations",
+"issn": [
+"2238-6262",
+"2238-6912"
+],
+"publisher": "Universidade Federal do Rio Grande do Sul",
+"q": "Q4",
+"rank": 623
+},
+{
+"name": "Journal of Belarusian Studies",
+"issn": [
+"0075-4161",
+"2052-6512"
+],
+"publisher": "Brill Academic Publishers",
+"q": "Q4",
+"rank": 624
+},
+{
+"name": "Revue Francaise de Science Politique",
+"issn": [
+"0035-2950",
+"1950-6686"
+],
+"publisher": "Presses de Sciences Po",
+"q": "Q4",
+"rank": 625
+},
+{
+"name": "Yearbook of Balkan and Baltic Studies",
+"issn": [
+"2613-7852",
+"2613-7844"
+],
+"publisher": "ELM Scholarly Press",
+"q": "Q4",
+"rank": 626
+},
+{
+"name": "RussianStudiesHu",
+"issn": [
+"2677-0660",
+"2677-1640"
+],
+"publisher": "Eotvos Lorand University Faculty of Arts, Russian Studies Center",
+"q": "Q4",
+"rank": 627
+},
+{
+"name": "Estudos Internacionais",
+"issn": [
+"2317-773X"
+],
+"publisher": "Editora PUC-Minas",
+"q": "Q4",
+"rank": 628
+},
+{
+"name": "Politica Economica",
+"issn": [
+"1973-8218",
+"1120-9496"
+],
+"publisher": "Societa Editrice II Mulino",
+"q": "Q4",
+"rank": 629
+},
+{
+"name": "Contemporary Arab Affairs",
+"issn": [
+"1755-0912",
+"1755-0920"
+],
+"publisher": "Brill Academic Publishers",
+"q": "Q4",
+"rank": 630
+},
+{
+"name": "Genocide Studies International",
+"issn": [
+"2291-1855",
+"2291-1847"
+],
+"publisher": "University of Toronto Press",
+"q": "Q4",
+"rank": 631
+},
+{
+"name": "Revue Internationale de Droit Penal",
+"issn": [
+"1951-6312",
+"0223-5404"
+],
+"publisher": "Maklu Publishers",
+"q": "Q4",
+"rank": 632
+},
+{
+"name": "Human Rights",
+"issn": [
+"2423-6489",
+"2538-6360"
+],
+"publisher": "Mofid University - Center for Human Rights Studies",
+"q": "Q4",
+"rank": 633
+},
+{
+"name": "Journal of American-East Asian Relations",
+"issn": [
+"1058-3947",
+"1876-5610"
+],
+"publisher": "Brill Academic Publishers",
+"q": "Q4",
+"rank": 634
+},
+{
+"name": "Revista Brasileira de Ciencias Policiais",
+"issn": [
+"2318-6917",
+"2178-0013"
+],
+"publisher": "National Police Academy",
+"q": "Q4",
+"rank": 635
+},
+{
+"name": "IdeAs",
+"issn": [
+"1950-5701"
+],
+"publisher": "Institut des Ameriques",
+"q": "Q4",
+"rank": 636
+},
+{
+"name": "Journal of Social, Political, and Economic Studies",
+"issn": [
+"0278-839X"
+],
+"publisher": "Council for Social and Economic Studies",
+"q": "Q4",
+"rank": 637
+},
+{
+"name": "North Korean Review",
+"issn": [
+"1551-2789",
+"1941-2886"
+],
+"publisher": "McFarland and Company, Inc",
+"q": "Q4",
+"rank": 638
+},
+{
+"name": "Ricerche di Storia Politica",
+"issn": [
+"1120-9526",
+"2612-1069"
+],
+"publisher": "Societa Editrice Il Mulino",
+"q": "Q4",
+"rank": 639
+},
+{
+"name": "Romanian Journal of Political Science",
+"issn": [
+"2068-7613",
+"1582-456X"
+],
+"publisher": "Romanian Academic Society",
+"q": "Q4",
+"rank": 640
+},
+{
+"name": "Comparative Political Theory",
+"issn": [
+"2666-9773",
+"2666-9765"
+],
+"publisher": "Brill Academic Publishers",
+"q": "Q4",
+"rank": 641
+},
+{
+"name": "Competition Policy International",
+"issn": [
+"1554-0189",
+"1554-6853"
+],
+"publisher": "Competition Policy International Inc.",
+"q": "Q4",
+"rank": 642
+},
+{
+"name": "Esprit",
+"issn": [
+"0014-0759",
+"2111-4579"
+],
+"publisher": "",
+"q": "Q4",
+"rank": 643
+},
+{
+"name": "Maghreb - Machrek",
+"issn": [
+"2271-6815",
+"1762-3162"
+],
+"publisher": "Editions ESKA",
+"q": "Q4",
+"rank": 644
+},
+{
+"name": "Politique Etrangere",
+"issn": [
+"0032-342X",
+"1958-8992"
+],
+"publisher": "Institut francais des relations internationales",
+"q": "Q4",
+"rank": 645
+},
+{
+"name": "Quaderni Fiorentini per la Storia del Pensiero Giuridico Moderno",
+"issn": [
+"0392-1867"
+],
+"publisher": "Giuffre Francis Lefebvre SPA",
+"q": "Q4",
+"rank": 646
+},
+{
+"name": "Verge: Studies in Global Asias",
+"issn": [
+"2373-5058",
+"2373-5066"
+],
+"publisher": "University of Minnesota Press",
+"q": "Q4",
+"rank": 647
+},
+{
+"name": "Cornell International Law Journal",
+"issn": [
+"0010-8812"
+],
+"publisher": "Cornell Law School",
+"q": "Q4",
+"rank": 648
+},
+{
+"name": "Cuadernos del Cendes",
+"issn": [
+"1012-2508"
+],
+"publisher": "Universidad Central de Venezuela",
+"q": "Q4",
+"rank": 649
+},
+{
+"name": "Journal of Maritime Law and Commerce",
+"issn": [
+"2162-4127",
+"0022-2410"
+],
+"publisher": "SPB Academic Publishing bv",
+"q": "Q4",
+"rank": 650
+},
+{
+"name": "Perspectives on Federalism",
+"issn": [
+"2036-5438"
+],
+"publisher": "Centro Studi Sul Federalismo",
+"q": "Q4",
+"rank": 651
+},
+{
+"name": "Russian Japanology Review",
+"issn": [
+"2658-6789",
+"2658-6444"
+],
+"publisher": "Association of Japanologists",
+"q": "Q4",
+"rank": 652
+},
+{
+"name": "Foreign Policy",
+"issn": [
+"0015-7228"
+],
+"publisher": "Carnegie Endowment for International Peace",
+"q": "Q4",
+"rank": 653
+},
+{
+"name": "Journal for Interdisciplinary Middle Eastern Studies",
+"issn": [
+"2522-347X",
+"2522-6959"
+],
+"publisher": "Ariel University Press",
+"q": "Q4",
+"rank": 654
+},
+{
+"name": "Malaysian Journal of International Relations",
+"issn": [
+"2289-5043",
+"2600-8181"
+],
+"publisher": "University of Malaya",
+"q": "Q4",
+"rank": 655
+},
+{
+"name": "Middle East Quarterly",
+"issn": [
+"1073-9467"
+],
+"publisher": "Middle East Forum",
+"q": "Q4",
+"rank": 656
+},
+{
+"name": "Revue Internationale et Strategique",
+"issn": [
+"1287-1672"
+],
+"publisher": "Institut de Relations Internationales et Strategiques",
+"q": "Q4",
+"rank": 657
+},
+{
+"name": "A Contrario",
+"issn": [
+"1660-7880",
+"1662-8667"
+],
+"publisher": "Editions Antipodes",
+"q": "Q4",
+"rank": 658
+},
+{
+"name": "Bolivian Studies Journal",
+"issn": [
+"2156-5163",
+"1074-2247"
+],
+"publisher": "University Library System, University of Pittsburgh",
+"q": "Q4",
+"rank": 659
+},
+{
+"name": "Japanese Journal of Southeast Asian Studies",
+"issn": [
+"2424-1377",
+"0563-8682"
+],
+"publisher": "Center for Southeast Asian Studies",
+"q": "Q4",
+"rank": 660
+},
+{
+"name": "Journal of China and International Relations",
+"issn": [
+"2245-8921"
+],
+"publisher": "Aalborg University",
+"q": "Q4",
+"rank": 661
+},
+{
+"name": "Parlement[s]",
+"issn": [
+"1768-6520",
+"1760-6233"
+],
+"publisher": "Pepper-L'Harmattan",
+"q": "Q4",
+"rank": 662
+},
+{
+"name": "Revista Aequitas",
+"issn": [
+"2174-9493"
+],
+"publisher": "Asociacion Veritas-Estudios sobre historia, derecho e instituciones",
+"q": "Q4",
+"rank": 663
+},
+{
+"name": "Safundi",
+"issn": [
+"1753-3171",
+"1543-1304"
+],
+"publisher": "Taylor and Francis Ltd.",
+"q": "Q4",
+"rank": 664
+},
+{
+"name": "Sguardo",
+"issn": [
+"2036-6558"
+],
+"publisher": "InSchibboleth Edizioni",
+"q": "Q4",
+"rank": 665
+},
+{
+"name": "Air and Space Power Review",
+"issn": [
+"2634-0976",
+"2634-0968"
+],
+"publisher": "Royal Air Force",
+"q": "Q4",
+"rank": 666
+},
+{
+"name": "Ciencia Nueva, Revista de Historia y Politica",
+"issn": [
+"2539-2662"
+],
+"publisher": "Technological University of Pereira",
+"q": "Q4",
+"rank": 667
+},
+{
+"name": "Cultures et Conflits",
+"issn": [
+"1777-5345",
+"1157-996X"
+],
+"publisher": "Pepper-L'Harmattan",
+"q": "Q4",
+"rank": 668
+},
+{
+"name": "Index on Censorship",
+"issn": [
+"1746-6067",
+"0306-4220"
+],
+"publisher": "SAGE Publications Inc.",
+"q": "Q4",
+"rank": 669
+},
+{
+"name": "Raisons Politiques",
+"issn": [
+"1291-1941",
+"1950-6708"
+],
+"publisher": "Presses de Sciences Po",
+"q": "Q4",
+"rank": 670
+},
+{
+"name": "Ratio Publica",
+"issn": [
+"2787-9569",
+"2787-9550"
+],
+"publisher": "Nugis Finem Publishing",
+"q": "Q4",
+"rank": 671
+},
+{
+"name": "Slovansky Prehled",
+"issn": [
+"0037-6922"
+],
+"publisher": "Czech Academy of Sciences, Institute of History",
+"q": "Q4",
+"rank": 672
+},
+{
+"name": "Stred",
+"issn": [
+"1803-9243"
+],
+"publisher": "Masaryk Institute and Archives of the Czech Academy of Sciences",
+"q": "Q4",
+"rank": 673
+},
+{
+"name": "Sulla Via del Catai",
+"issn": [
+"1970-3449"
+],
+"publisher": "Centro Studi Martino Martini",
+"q": "Q4",
+"rank": 674
+},
+{
+"name": "Internationale Politik",
+"issn": [
+"1430-175X"
+],
+"publisher": "Deutsche Gesellschaft fuer Auswartige Politik e.V.",
+"q": "Q4",
+"rank": 675
+},
+{
+"name": "Landfall",
+"issn": [
+"0023-7930"
+],
+"publisher": "University of Otago Press",
+"q": "Q4",
+"rank": 676
+},
+{
+"name": "Perspectives on Political Science",
+"issn": [
+"1045-7097",
+"1930-5478"
+],
+"publisher": "Routledge",
+"q": "Q4",
+"rank": 677
+}
+]

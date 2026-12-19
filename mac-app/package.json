@@ -1,0 +1,21 @@
+{
+  "name": "igaic-radar",
+  "productName": "IGAIC Radar",
+  "version": "2.2.3",
+  "description": "AI politics, policy and governance news and research, in one Mac app.",
+  "main": "src/main.js",
+  "author": "IGAIC",
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "electron .",
+    "test:fetch": "node scripts/smoke.js"
+  },
+  "dependencies": {
+    "fast-xml-parser": "5.12.1",
+    "@fontsource/space-mono": "5.3.1"
+  },
+  "devDependencies": {
+    "electron": "45.8.2",
+    "@electron/packager": "20.3.1"
+  }
+}
