@@ -12,7 +12,6 @@ export async function GET(req) {
   const origin = new URL(req.url).origin;
   const to = dhakaDay(Date.now()); const from = dhakaDay(Date.now() - 6 * 86400e3);
   const urls = makeBatches(journals).map(b => `${origin}/api/papers?${new URLSearchParams({ issns: b.flatMap(j => j.issn).join(','), from, to })}`);
-  urls.push(`${origin}/api/news?${new URLSearchParams({ days: 7 })}`);
   let next = 0, ok = 0;
   const worker = async () => { while (next < urls.length) { const u = urls[next++]; try { const r = await fetch(u); if (r.ok) ok++; } catch {} } };
   await Promise.all([worker(), worker(), worker(), worker()]);
