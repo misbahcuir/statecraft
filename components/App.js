@@ -263,12 +263,11 @@ export default function App() {
           {tab === 'research' && !loading && topics.size === 0 && !journal && !filter && papers.length > 0 && <Spotlight papers={papers} onTopic={toggleTopic} onJournal={setJournal} />}
           {tab === 'news' && !newsLoading && news?.topPicks?.length > 0 && topics.size === 0 && !filter && <Lead picks={news.topPicks.slice(0, 6)} />}
 
-          <div className="list">
-            {visible.slice(0, shown).map((it, i) => it.kind === 'paper'
+          <Masonry>
+            {[...visible.slice(0, shown).map((it, i) => it.kind === 'paper'
               ? <Paper key={it.id} p={it} i={i} saved={savedSet.has(savedKey(it))} onSave={e => setSavePop({ it, rect: e.currentTarget.getBoundingClientRect() })} onUnsave={() => unsave(it)} onCite={() => copy(citation(it), 'Citation copied')} onTopic={toggleTopic} activeTopics={topics} />
-              : <Story key={it.id} n={it} i={i} saved={savedSet.has(savedKey(it))} onSave={e => setSavePop({ it, rect: e.currentTarget.getBoundingClientRect() })} onUnsave={() => unsave(it)} />)}
-            {loading && visible.length < 6 && Array.from({ length: 6 }, (_, i) => <Skeleton key={'s' + i} />)}
-          </div>
+              : <Story key={it.id} n={it} i={i} saved={savedSet.has(savedKey(it))} onSave={e => setSavePop({ it, rect: e.currentTarget.getBoundingClientRect() })} onUnsave={() => unsave(it)} />), ...((loading && visible.length < 6 && Array.from({ length: 6 }, (_, i) => <Skeleton key={'s' + i} />)) || [])]}
+          </Masonry>
           {!loading && !visible.length && <div className="empty">
             {base.length ? <>Nothing matches these filters. <button className="link" onClick={clearFilters}>Clear filters</button></> : tab === 'research' ? 'No articles in this period yet. Journals publish in batches, so try a longer period or turn on more journal ranks.' : 'No stories found. Try a longer period.'}
           </div>}
@@ -491,4 +490,19 @@ function Footer({ onTab, onLibrary }) {
       </div>
     </footer>
   );
+}
+
+// Masonry: cards keep their own height; each goes to the next column in turn, so reading order stays left to right.
+function Masonry({ children, min = 420, gap = 16 }) {
+  const ref = useRef(null);
+  const [cols, setCols] = useState(1);
+  useEffect(() => {
+    const el = ref.current; if (!el) return;
+    const ro = new ResizeObserver(([e]) => setCols(Math.max(1, Math.floor((e.contentRect.width + gap) / (min + gap)))));
+    ro.observe(el); return () => ro.disconnect();
+  }, [min, gap]);
+  const items = (Array.isArray(children) ? children : [children]).flat().filter(Boolean);
+  const columns = Array.from({ length: cols }, () => []);
+  items.forEach((c, i) => columns[i % cols].push(c));
+  return <div className="list" ref={ref} style={{ '--cols': cols }}>{columns.map((c, i) => <div className="col" key={i}>{c}</div>)}</div>;
 }
