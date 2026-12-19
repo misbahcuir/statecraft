@@ -3,7 +3,7 @@ import { Google_Sans, Inter } from 'next/font/google';
 const sans = Google_Sans({ subsets: ['latin'], weight: ['400', '500', '600', '700'], variable: '--font-sans', display: 'swap' });
 const text = Inter({ subsets: ['latin'], weight: ['400', '500'], variable: '--font-text', display: 'swap' });
 const SITE = 'https://thestatecraft.vercel.app';
-const TITLE = 'thestatecraft · IR research & news';
+const TITLE = 'thestatecraft | Contemporary Research on International Relations';
 const DESC = 'The newest articles from 677 SCImago-ranked Political Science and International Relations journals, Q1 to Q4, plus world politics news. Filter by topic, rank and date. Free.';
 export const metadata = {
   metadataBase: new URL(SITE),
