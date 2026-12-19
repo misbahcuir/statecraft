@@ -21,7 +21,8 @@ export async function GET(req) {
   const out = []; let cursor = '*'; let pages = 0; let total = 0;
   try {
     while (pages < 8) {
-      const p = new URLSearchParams({ filter, rows: '1000', cursor, sort: 'published', order: 'desc', select: 'DOI,title,container-title,ISSN,published,author,abstract,URL,is-referenced-by-count,license' });
+      // Crossref does not allow sorting together with cursor paging, so the browser sorts.
+      const p = new URLSearchParams({ filter, rows: '1000', cursor, select: 'DOI,title,container-title,ISSN,published,author,abstract,URL,is-referenced-by-count,license' });
       if (q) p.set('query.bibliographic', q);
       if (process.env.CROSSREF_MAILTO) p.set('mailto', process.env.CROSSREF_MAILTO);
       let res;

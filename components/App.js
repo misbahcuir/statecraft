@@ -185,7 +185,7 @@ export default function App() {
     <div className="shell">
       <Backdrop />
       <aside className={`side ${sideOpen ? 'open' : ''}`}>
-        <div className="brand"><Mark /><span>{APP_NAME}</span></div>
+        <div className="brand"><span>{APP_NAME}</span><small>by Misbah</small></div>
         <p className="tagline">What IR and politics journals are publishing now</p>
         <nav className="tabs" aria-label="Sections">
           <button aria-current={tab === 'research' ? 'page' : undefined} onClick={() => { set({ tab: 'research' }); setSideOpen(false); }}><Icon d="M4 5.5C6 4.5 8 4.5 10 6c2-1.5 4-1.5 6-.5V15c-2-1-4-1-6 .5-2-1.5-4-1.5-6-.5V5.5ZM10 6v9.5" />Journal research</button>
@@ -431,13 +431,6 @@ function Library({ library, setLibrary, onClose, onCopy, flash }) {
 
 const Skeleton = () => <div className="card sk-card"><span className="sk" style={{ width: '40%' }} /><span className="sk h" style={{ width: '85%' }} /><span className="sk" style={{ width: '60%' }} /><span className="sk" style={{ width: '92%' }} /></div>;
 const Icon = ({ d }) => <svg viewBox="0 0 20 20" aria-hidden="true"><path d={d} /></svg>;
-const Mark = () => (
-  <svg className="mark" viewBox="0 0 32 32" aria-hidden="true">
-    <circle cx="16" cy="16" r="12.5" />
-    <path d="M3.5 16h25M16 3.5c3.5 3.4 5.2 7.6 5.2 12.5S19.5 25.1 16 28.5M16 3.5c-3.5 3.4-5.2 7.6-5.2 12.5s1.7 9.1 5.2 12.5" />
-    <path className="needle" d="m16 8 2.2 8-2.2 8-2.2-8Z" />
-  </svg>
-);
 // Faint IR motifs behind everything: globe, scales, dove, flag, handshake.
 const Backdrop = () => (
   <div className="backdrop" aria-hidden="true">
