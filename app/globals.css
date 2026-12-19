@@ -93,7 +93,7 @@ svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width:
 .menu { display: none; }
 .bottombar, .mbrand { display: none; }
 
-.content { padding: 18px 28px 60px; animation: enter .3s var(--ease); container-type: inline-size; }
+.content { flex: 1 0 auto; padding: 18px 28px 60px; animation: enter .3s var(--ease); container-type: inline-size; }
 @keyframes enter { from { opacity: 0; transform: translateY(6px); } }
 .status { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; font-size: 13.5px; color: var(--muted); min-height: 24px; margin-bottom: 12px; }
 .status .err { color: var(--warn); }
@@ -194,7 +194,7 @@ svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width:
 @media (min-width: 901px) { .scope button { cursor: default; pointer-events: none; } }
 
 /* Footer */
-.foot { position: relative; z-index: 1; border-top: 1px solid var(--line); background: var(--surface); margin-top: 24px; }
+.foot { position: relative; z-index: 1; flex: none; border-top: 1px solid var(--line); background: var(--surface); margin-top: 24px; }
 .foot-main { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) auto; gap: 48px; padding: 48px 28px 44px; max-width: 1240px; }
 .foot-about p { margin: 16px 0 0; max-width: 380px; font-size: 14px; line-height: 1.6; color: var(--muted); }
 .dev { display: block; max-width: 380px; border: 1px solid var(--line); background: color-mix(in srgb, var(--bg) 70%, transparent); border-radius: 16px; padding: 16px; text-decoration: none; transition: transform .2s var(--ease), border-color .2s, box-shadow .2s, background .2s; }
