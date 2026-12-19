@@ -1,4 +1,7 @@
 import './globals.css';
+import { Google_Sans, Inter } from 'next/font/google';
+const sans = Google_Sans({ subsets: ['latin'], weight: ['400', '500', '600', '700'], variable: '--font-sans', display: 'swap' });
+const text = Inter({ subsets: ['latin'], weight: ['400', '500'], variable: '--font-text', display: 'swap' });
 const SITE = 'https://thestatecraft.vercel.app';
 const TITLE = 'the statecraft · New research in IR and political science';
 const DESC = 'The newest articles from 677 SCImago-ranked Political Science and International Relations journals, Q1 to Q4, plus world politics news. Filter by topic, rank and date. Free.';
@@ -13,12 +16,7 @@ export const metadata = {
 export const viewport = { themeColor: [{ media: '(prefers-color-scheme: light)', color: '#f7f9f8' }, { media: '(prefers-color-scheme: dark)', color: '#0d1615' }] };
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&family=Inter:wght@400;500&display=swap" />
-      </head>
+    <html lang="en" className={`${sans.variable} ${text.variable}`}>
       <body>{children}</body>
     </html>
   );

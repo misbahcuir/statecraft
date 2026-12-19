@@ -12,7 +12,7 @@ const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 
 export async function GET(req) {
   const sp = new URL(req.url).searchParams;
-  const issns = (sp.get('issns') || '').split(',').filter(i => /^\d{4}-\d{3}[\dX]$/.test(i)).slice(0, 80);
+  const issns = (sp.get('issns') || '').split(',').filter(i => /^\d{4}-\d{3}[\dX]$/.test(i)).slice(0, 120);
   const from = sp.get('from'); const to = sp.get('to');
   const q = (sp.get('q') || '').slice(0, 200);
   if (!issns.length || !DATE_RE.test(from || '') || !DATE_RE.test(to || '')) return Response.json({ error: 'bad request' }, { status: 400 });
@@ -58,5 +58,5 @@ export async function GET(req) {
   } catch (e) {
     return Response.json({ error: e.message, items: out }, { status: 502 });
   }
-  return Response.json({ items: out, total }, { headers: { 'Cache-Control': 'public, s-maxage=3600, stale-while-revalidate=86400' } });
+  return Response.json({ items: out, total }, { headers: { 'Cache-Control': 'public, s-maxage=21600, stale-while-revalidate=604800' } });
 }

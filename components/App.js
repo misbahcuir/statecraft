@@ -7,7 +7,7 @@ export const APP_NAME = 'Statecraft';
 const RANGES = [[1, 'Today'], [3, 'Last 3 days'], [7, 'Last week'], [30, 'Last month'], [90, 'Last 3 months'], [182, 'Last 6 months'], [365, 'Last year']];
 const NEWS_RANGES = [[1, 'Today'], [3, 'Last 3 days'], [7, 'Last week'], [30, 'Last month']];
 const QUARTILES = ['Q1', 'Q2', 'Q3', 'Q4'];
-const BATCH = 30;
+const BATCH_ISSNS = 110; // ISSNs per request (the API takes up to 120)
 const LIB_KEY = 'statecraft-library-v1';
 const UI_KEY = 'statecraft-ui-v3';
 const ALL_Q = ['Q1', 'Q2', 'Q3', 'Q4'];
@@ -85,7 +85,9 @@ export default function App() {
     const id = ++run.current;
     const to = isoDay(Date.now()); const from = isoDay(Date.now() - (ui.days - 1) * 86400e3);
     const batches = [];
-    for (let i = 0; i < selectedJournals.length; i += BATCH) batches.push(selectedJournals.slice(i, i + BATCH));
+    let cur = [], n = 0;
+    for (const j of selectedJournals) { if (n + j.issn.length > BATCH_ISSNS && cur.length) { batches.push(cur); cur = []; n = 0; } cur.push(j); n += j.issn.length; }
+    if (cur.length) batches.push(cur);
     setPapers([]); setJournal('');
     setProgress({ done: 0, total: batches.length, errors: 0, loading: true });
     let next = 0; const seen = new Set();
