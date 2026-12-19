@@ -48,14 +48,14 @@ function download(name, text) {
 
 function useStored(key, initial) {
   const [v, setV] = useState(initial);
-  const loaded = useRef(false);
-  useEffect(() => { try { const s = localStorage.getItem(key); if (s) setV(JSON.parse(s)); } catch {} loaded.current = true; }, [key]);
-  useEffect(() => { if (loaded.current) try { localStorage.setItem(key, JSON.stringify(v)); } catch {} }, [key, v]);
-  return [v, setV];
+  const [ready, setReady] = useState(false);
+  useEffect(() => { try { const s = localStorage.getItem(key); if (s) setV(JSON.parse(s)); } catch {} setReady(true); }, [key]);
+  useEffect(() => { if (ready) try { localStorage.setItem(key, JSON.stringify(v)); } catch {} }, [key, v, ready]);
+  return [v, setV, ready];
 }
 
 export default function App() {
-  const [ui, setUi] = useStored(UI_KEY, { tab: 'research', days: 7, newsDays: 7, quartiles: ALL_Q, sort: 'newest' });
+  const [ui, setUi, uiReady] = useStored(UI_KEY, { tab: 'research', days: 7, newsDays: 7, quartiles: ALL_Q, sort: 'newest' });
   const [library, setLibrary] = useStored(LIB_KEY, { folders: [], items: [] });
   const tab = ui.tab;
   const set = patch => setUi(u => ({ ...u, ...patch }));
@@ -78,10 +78,11 @@ export default function App() {
   const [papers, setPapers] = useState([]);
   const [progress, setProgress] = useState({ done: 0, total: 0, errors: 0, loading: false });
   const run = useRef(0);
-  const selectedJournals = useMemo(() => journalsData.filter(j => ui.quartiles.includes(j.q)), [ui.quartiles]);
+  const qKey = ui.quartiles.join(',');
+  const selectedJournals = useMemo(() => journalsData.filter(j => qKey.includes(j.q)), [qKey]);
 
   useEffect(() => {
-    if (tab !== 'research') return;
+    if (tab !== 'research' || !uiReady) return;
     const id = ++run.current;
     const to = isoDay(Date.now()); const from = isoDay(Date.now() - (ui.days - 1) * 86400e3);
     const batches = makeBatches(selectedJournals);
@@ -104,21 +105,21 @@ export default function App() {
       }
     };
     Promise.all([worker(), worker(), worker(), worker()]).then(() => { if (id === run.current) setProgress(p => ({ ...p, loading: false })); });
-  }, [tab, ui.days, selectedJournals, query]);
+  }, [tab, ui.days, selectedJournals, query, uiReady]);
 
   // ---------- news loading ----------
   const [news, setNews] = useState(null);
   const [newsLoading, setNewsLoading] = useState(false);
   const newsRun = useRef(0);
   useEffect(() => {
-    if (tab !== 'news') return;
+    if (tab !== 'news' || !uiReady) return;
     const id = ++newsRun.current;
     setNewsLoading(true); setNews(null);
     fetch(`/api/news?${new URLSearchParams({ days: ui.newsDays, ...(query ? { q: query } : {}) })}`)
       .then(r => r.json()).then(d => { if (id === newsRun.current) setNews({ ...d, items: (d.items || []).map(n => ({ ...n, kind: 'news', topics: TOPICS.filter(t => t.re.test(textOf(n))).map(t => t.id) })) }); })
       .catch(() => { if (id === newsRun.current) setNews({ items: [], topPicks: [], errors: ['Could not reach the news service'] }); })
       .finally(() => { if (id === newsRun.current) setNewsLoading(false); });
-  }, [tab, ui.newsDays, query]);
+  }, [tab, ui.newsDays, query, uiReady]);
 
   // ---------- filtering ----------
   const base = tab === 'research' ? papers : (news?.items || []);
